@@ -1,0 +1,42 @@
+{
+ "chart": "line",
+ "level": 2,
+ "axis": "month",
+ "title": "Revenue vs Returns by month",
+ "categories": [
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep"
+ ],
+ "series": [
+  {
+   "name": "Revenue",
+   "color": "blue",
+   "values": [
+    70,
+    66,
+    82,
+    51,
+    59
+   ]
+  },
+  {
+   "name": "Returns",
+   "color": "cyan",
+   "values": [
+    62,
+    54,
+    52,
+    58,
+    54
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

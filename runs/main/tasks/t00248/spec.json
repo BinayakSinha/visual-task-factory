@@ -1,0 +1,42 @@
+{
+ "chart": "bar",
+ "level": 2,
+ "axis": "year",
+ "title": "Users vs Orders by year",
+ "categories": [
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022"
+ ],
+ "series": [
+  {
+   "name": "Users",
+   "color": "red",
+   "values": [
+    35,
+    95,
+    41,
+    29,
+    11
+   ]
+  },
+  {
+   "name": "Orders",
+   "color": "purple",
+   "values": [
+    5,
+    41,
+    53,
+    47,
+    29
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

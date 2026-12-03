@@ -1,0 +1,28 @@
+{
+ "id": "t00260b",
+ "pair_id": "t00260",
+ "seed": 1890322092,
+ "chart": "line",
+ "level": 1,
+ "qtype": "trend",
+ "params": {
+  "s": 0
+ },
+ "conflict": "misleading_title",
+ "question": "Between 2017 and 2020, did Costs increase or decrease overall?",
+ "options": [
+  "Increased",
+  "Decreased"
+ ],
+ "answer_idx": 1,
+ "answer": "Decreased",
+ "gt_margin": 12,
+ "image": "tasks/t00260b/image.png",
+ "spec": "tasks/t00260b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

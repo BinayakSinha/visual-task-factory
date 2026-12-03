@@ -1,0 +1,29 @@
+{
+ "chart": "line",
+ "level": 1,
+ "axis": "year",
+ "title": "Users by year",
+ "categories": [
+  "2017",
+  "2018",
+  "2019",
+  "2020"
+ ],
+ "series": [
+  {
+   "name": "Users",
+   "color": "orange",
+   "values": [
+    71,
+    80,
+    99,
+    87
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

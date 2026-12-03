@@ -1,0 +1,35 @@
+{
+ "chart": "bar",
+ "level": 2,
+ "axis": "region",
+ "title": "Signups by region",
+ "categories": [
+  "Inland",
+  "Central",
+  "Harbor",
+  "North",
+  "South",
+  "East",
+  "Coastal"
+ ],
+ "series": [
+  {
+   "name": "Signups",
+   "color": "green",
+   "values": [
+    71,
+    23,
+    59,
+    29,
+    65,
+    95,
+    47
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

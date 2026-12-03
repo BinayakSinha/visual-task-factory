@@ -1,0 +1,31 @@
+{
+ "chart": "bar",
+ "level": 1,
+ "axis": "year",
+ "title": "Returns by year",
+ "categories": [
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024"
+ ],
+ "series": [
+  {
+   "name": "Returns",
+   "color": "blue",
+   "values": [
+    89,
+    41,
+    17,
+    53,
+    77
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": true,
+ "rotate_labels": false,
+ "conflict": null
+}

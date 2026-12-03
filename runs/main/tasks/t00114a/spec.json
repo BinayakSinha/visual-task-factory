@@ -1,0 +1,73 @@
+{
+ "chart": "bar",
+ "level": 3,
+ "axis": "year",
+ "title": "Returns vs Users vs Signups by year",
+ "categories": [
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024"
+ ],
+ "series": [
+  {
+   "name": "Returns",
+   "color": "purple",
+   "values": [
+    89,
+    47,
+    23,
+    65,
+    44,
+    56,
+    98,
+    77,
+    20,
+    92
+   ]
+  },
+  {
+   "name": "Users",
+   "color": "orange",
+   "values": [
+    74,
+    20,
+    80,
+    41,
+    14,
+    5,
+    68,
+    92,
+    32,
+    56
+   ]
+  },
+  {
+   "name": "Signups",
+   "color": "blue",
+   "values": [
+    17,
+    23,
+    62,
+    53,
+    32,
+    11,
+    59,
+    68,
+    50,
+    92
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": true,
+ "conflict": null
+}

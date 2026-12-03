@@ -1,0 +1,35 @@
+{
+ "chart": "line",
+ "level": 2,
+ "axis": "month",
+ "title": "Costs by month",
+ "categories": [
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep"
+ ],
+ "series": [
+  {
+   "name": "Costs",
+   "color": "purple",
+   "values": [
+    66,
+    87,
+    83,
+    68,
+    28,
+    6,
+    5
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

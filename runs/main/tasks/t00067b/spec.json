@@ -1,0 +1,33 @@
+{
+ "chart": "bar",
+ "level": 2,
+ "axis": "region",
+ "title": "Returns by region",
+ "categories": [
+  "East",
+  "Harbor",
+  "West",
+  "Central",
+  "North",
+  "Inland"
+ ],
+ "series": [
+  {
+   "name": "Returns",
+   "color": "orange",
+   "values": [
+    17,
+    23,
+    77,
+    11,
+    65,
+    71
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

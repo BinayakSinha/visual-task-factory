@@ -1,0 +1,28 @@
+{
+ "id": "t00012b",
+ "pair_id": "t00012",
+ "seed": 1796035739,
+ "chart": "bar",
+ "level": 2,
+ "qtype": "top_series_at",
+ "params": {
+  "c": 4
+ },
+ "conflict": null,
+ "question": "In Ember, which series has the highest value?",
+ "options": [
+  "Costs",
+  "Revenue"
+ ],
+ "answer_idx": 1,
+ "answer": "Revenue",
+ "gt_margin": 12,
+ "image": "tasks/t00012b/image.png",
+ "spec": "tasks/t00012b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

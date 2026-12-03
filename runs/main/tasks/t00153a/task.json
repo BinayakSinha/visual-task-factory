@@ -1,0 +1,30 @@
+{
+ "id": "t00153a",
+ "pair_id": "t00153",
+ "seed": 1492026737,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "compare_pair",
+ "params": {
+  "s": 0,
+  "a": 1,
+  "b": 2
+ },
+ "conflict": null,
+ "question": "Is Revenue higher in Apr than in May?",
+ "options": [
+  "Yes",
+  "No"
+ ],
+ "answer_idx": 1,
+ "answer": "No",
+ "gt_margin": 39,
+ "image": "tasks/t00153a/image.png",
+ "spec": "tasks/t00153a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 123.0,
+  "reasons": []
+ }
+}

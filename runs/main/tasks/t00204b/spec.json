@@ -1,0 +1,48 @@
+{
+ "chart": "bar",
+ "level": 2,
+ "axis": "product",
+ "title": "Signups vs Orders by product",
+ "categories": [
+  "Alpha",
+  "Ember",
+  "Delta",
+  "Bravo",
+  "Granite",
+  "Helix",
+  "Cobalt"
+ ],
+ "series": [
+  {
+   "name": "Signups",
+   "color": "blue",
+   "values": [
+    29,
+    59,
+    17,
+    83,
+    11,
+    41,
+    71
+   ]
+  },
+  {
+   "name": "Orders",
+   "color": "red",
+   "values": [
+    59,
+    71,
+    11,
+    95,
+    23,
+    35,
+    89
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

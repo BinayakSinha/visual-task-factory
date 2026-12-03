@@ -1,0 +1,30 @@
+{
+ "id": "t00186b",
+ "pair_id": "t00186",
+ "seed": 1720926262,
+ "chart": "bar",
+ "level": 1,
+ "qtype": "count_greater",
+ "params": {
+  "s": 0,
+  "c": 2
+ },
+ "conflict": null,
+ "question": "In how many other products is Revenue higher than in Delta?",
+ "options": [
+  "0",
+  "1",
+  "2"
+ ],
+ "answer_idx": 0,
+ "answer": "0",
+ "gt_margin": 6,
+ "image": "tasks/t00186b/image.png",
+ "spec": "tasks/t00186b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 0,
+  "margin_px": 19.0,
+  "reasons": []
+ }
+}

@@ -1,0 +1,31 @@
+{
+ "id": "t00006b",
+ "pair_id": "t00006",
+ "seed": 1570621944,
+ "chart": "bar",
+ "level": 2,
+ "qtype": "argmax_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which region has the highest Costs?",
+ "options": [
+  "West",
+  "Metro",
+  "East",
+  "Rural",
+  "South"
+ ],
+ "answer_idx": 4,
+ "answer": "South",
+ "gt_margin": 12,
+ "image": "tasks/t00006b/image.png",
+ "spec": "tasks/t00006b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 4,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

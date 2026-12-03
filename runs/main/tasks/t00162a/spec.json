@@ -1,0 +1,33 @@
+{
+ "chart": "line",
+ "level": 2,
+ "axis": "month",
+ "title": "Users rose steadily from Jan to Jun",
+ "categories": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun"
+ ],
+ "series": [
+  {
+   "name": "Users",
+   "color": "orange",
+   "values": [
+    33,
+    26,
+    29,
+    14,
+    8,
+    20
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": "misleading_title"
+}

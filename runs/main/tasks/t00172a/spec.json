@@ -1,0 +1,54 @@
+{
+ "chart": "bar",
+ "level": 3,
+ "axis": "region",
+ "title": "Signups vs Returns by region",
+ "categories": [
+  "Coastal",
+  "Metro",
+  "Harbor",
+  "North",
+  "Rural",
+  "South",
+  "West",
+  "East",
+  "Inland"
+ ],
+ "series": [
+  {
+   "name": "Signups",
+   "color": "blue",
+   "values": [
+    38,
+    71,
+    8,
+    98,
+    20,
+    26,
+    11,
+    59,
+    47
+   ]
+  },
+  {
+   "name": "Returns",
+   "color": "red",
+   "values": [
+    38,
+    89,
+    29,
+    8,
+    17,
+    59,
+    50,
+    71,
+    47
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": true,
+ "conflict": null
+}

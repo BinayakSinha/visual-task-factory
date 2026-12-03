@@ -1,0 +1,29 @@
+{
+ "chart": "bar",
+ "level": 1,
+ "axis": "product",
+ "title": "Signups by product",
+ "categories": [
+  "Helix",
+  "Ion",
+  "Delta",
+  "Cobalt"
+ ],
+ "series": [
+  {
+   "name": "Signups",
+   "color": "cyan",
+   "values": [
+    89,
+    41,
+    29,
+    77
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": true,
+ "rotate_labels": false,
+ "conflict": null
+}

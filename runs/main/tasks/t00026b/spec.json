@@ -1,0 +1,27 @@
+{
+ "chart": "line",
+ "level": 1,
+ "axis": "year",
+ "title": "Revenue by year",
+ "categories": [
+  "2020",
+  "2021",
+  "2022"
+ ],
+ "series": [
+  {
+   "name": "Revenue",
+   "color": "cyan",
+   "values": [
+    60,
+    54,
+    72
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

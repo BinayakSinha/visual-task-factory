@@ -1,0 +1,31 @@
+{
+ "id": "t00021a",
+ "pair_id": "t00021",
+ "seed": 1703729684,
+ "chart": "bar",
+ "level": 2,
+ "qtype": "rank2_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which product has the second-highest Orders?",
+ "options": [
+  "Alpha",
+  "Granite",
+  "Delta",
+  "Ion",
+  "Cobalt"
+ ],
+ "answer_idx": 4,
+ "answer": "Cobalt",
+ "gt_margin": 12,
+ "image": "tasks/t00021a/image.png",
+ "spec": "tasks/t00021a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 4,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

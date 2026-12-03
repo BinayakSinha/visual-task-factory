@@ -1,0 +1,34 @@
+{
+ "id": "t00064a",
+ "pair_id": "t00064",
+ "seed": 333377414,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "argmax_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which month has the highest Revenue?",
+ "options": [
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep"
+ ],
+ "answer_idx": 4,
+ "answer": "Jun",
+ "gt_margin": 3,
+ "image": "tasks/t00064a/image.png",
+ "spec": "tasks/t00064a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 4,
+  "margin_px": 10.0,
+  "reasons": []
+ }
+}

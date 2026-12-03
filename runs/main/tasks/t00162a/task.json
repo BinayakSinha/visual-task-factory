@@ -1,0 +1,28 @@
+{
+ "id": "t00162a",
+ "pair_id": "t00162",
+ "seed": 1339395518,
+ "chart": "line",
+ "level": 2,
+ "qtype": "trend",
+ "params": {
+  "s": 0
+ },
+ "conflict": "misleading_title",
+ "question": "Between Jan and Jun, did Users increase or decrease overall?",
+ "options": [
+  "Increased",
+  "Decreased"
+ ],
+ "answer_idx": 1,
+ "answer": "Decreased",
+ "gt_margin": 13,
+ "image": "tasks/t00162a/image.png",
+ "spec": "tasks/t00162a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 41.0,
+  "reasons": []
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "chart": "bar",
+ "level": 3,
+ "axis": "product",
+ "title": "Users vs Costs by product",
+ "categories": [
+  "Jade",
+  "Delta",
+  "Granite",
+  "Bravo",
+  "Helix",
+  "Falcon",
+  "Cobalt"
+ ],
+ "series": [
+  {
+   "name": "Users",
+   "color": "green",
+   "values": [
+    20,
+    80,
+    50,
+    77,
+    26,
+    29,
+    11
+   ]
+  },
+  {
+   "name": "Costs",
+   "color": "blue",
+   "values": [
+    65,
+    68,
+    35,
+    92,
+    86,
+    53,
+    77
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

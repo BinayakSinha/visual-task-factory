@@ -1,0 +1,30 @@
+{
+ "id": "t00200a",
+ "pair_id": "t00200",
+ "seed": 1566099205,
+ "chart": "line",
+ "level": 1,
+ "qtype": "compare_pair",
+ "params": {
+  "s": 0,
+  "a": 2,
+  "b": 1
+ },
+ "conflict": null,
+ "question": "Is Signups higher in 2020 than in 2019?",
+ "options": [
+  "Yes",
+  "No"
+ ],
+ "answer_idx": 1,
+ "answer": "No",
+ "gt_margin": 5,
+ "image": "tasks/t00200a/image.png",
+ "spec": "tasks/t00200a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 16.0,
+  "reasons": []
+ }
+}

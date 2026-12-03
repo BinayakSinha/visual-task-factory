@@ -1,0 +1,36 @@
+{
+ "id": "t00160a",
+ "pair_id": "t00160",
+ "seed": 2063281256,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "argmax_cat",
+ "params": {
+  "s": 1
+ },
+ "conflict": null,
+ "question": "Which region has the highest Revenue?",
+ "options": [
+  "West",
+  "Rural",
+  "Metro",
+  "Central",
+  "North",
+  "Inland",
+  "East",
+  "Harbor",
+  "Coastal",
+  "South"
+ ],
+ "answer_idx": 9,
+ "answer": "South",
+ "gt_margin": 12,
+ "image": "tasks/t00160a/image.png",
+ "spec": "tasks/t00160a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 9,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "id": "t00069a",
+ "pair_id": "t00069",
+ "seed": 1959386986,
+ "chart": "line",
+ "level": 2,
+ "qtype": "top_series_at",
+ "params": {
+  "c": 1
+ },
+ "conflict": null,
+ "question": "In Feb, which series has the highest value?",
+ "options": [
+  "Costs",
+  "Returns"
+ ],
+ "answer_idx": 1,
+ "answer": "Returns",
+ "gt_margin": 9,
+ "image": "tasks/t00069a/image.png",
+ "spec": "tasks/t00069a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 29.0,
+  "reasons": []
+ }
+}

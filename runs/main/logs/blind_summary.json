@@ -1,0 +1,45 @@
+{
+ "model": "ollama:qwen3:4b",
+ "by_qtype": {
+  "always_above": {
+   "n": 15,
+   "blind_acc": 0.733,
+   "chance": 0.5
+  },
+  "argmax_cat": {
+   "n": 112,
+   "blind_acc": 0.214,
+   "chance": 0.196
+  },
+  "argmin_cat": {
+   "n": 70,
+   "blind_acc": 0.214,
+   "chance": 0.198
+  },
+  "compare_pair": {
+   "n": 107,
+   "blind_acc": 0.505,
+   "chance": 0.5
+  },
+  "count_greater": {
+   "n": 62,
+   "blind_acc": 0.21,
+   "chance": 0.193
+  },
+  "rank2_cat": {
+   "n": 55,
+   "blind_acc": 0.164,
+   "chance": 0.202
+  },
+  "top_series_at": {
+   "n": 61,
+   "blind_acc": 0.492,
+   "chance": 0.454
+  },
+  "trend": {
+   "n": 54,
+   "blind_acc": 0.481,
+   "chance": 0.5
+  }
+ }
+}

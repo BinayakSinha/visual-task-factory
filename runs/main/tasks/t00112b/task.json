@@ -1,0 +1,28 @@
+{
+ "id": "t00112b",
+ "pair_id": "t00112",
+ "seed": 1002170858,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "top_series_at",
+ "params": {
+  "c": 3
+ },
+ "conflict": null,
+ "question": "In Helix, which series has the highest value?",
+ "options": [
+  "Orders",
+  "Revenue"
+ ],
+ "answer_idx": 1,
+ "answer": "Revenue",
+ "gt_margin": 12,
+ "image": "tasks/t00112b/image.png",
+ "spec": "tasks/t00112b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

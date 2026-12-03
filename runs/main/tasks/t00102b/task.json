@@ -1,0 +1,28 @@
+{
+ "id": "t00102b",
+ "pair_id": "t00102",
+ "seed": 1195809357,
+ "chart": "bar",
+ "level": 2,
+ "qtype": "top_series_at",
+ "params": {
+  "c": 4
+ },
+ "conflict": null,
+ "question": "In Aug, which series has the highest value?",
+ "options": [
+  "Returns",
+  "Signups"
+ ],
+ "answer_idx": 1,
+ "answer": "Signups",
+ "gt_margin": 12,
+ "image": "tasks/t00102b/image.png",
+ "spec": "tasks/t00102b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 37.0,
+  "reasons": []
+ }
+}

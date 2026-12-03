@@ -1,0 +1,30 @@
+{
+ "id": "t00124a",
+ "pair_id": "t00124",
+ "seed": 231897701,
+ "chart": "bar",
+ "level": 1,
+ "qtype": "rank2_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which product has the second-highest Signups?",
+ "options": [
+  "Helix",
+  "Ion",
+  "Delta",
+  "Cobalt"
+ ],
+ "answer_idx": 3,
+ "answer": "Cobalt",
+ "gt_margin": 12,
+ "image": "tasks/t00124a/image.png",
+ "spec": "tasks/t00124a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 3,
+  "margin_px": 37.0,
+  "reasons": []
+ }
+}

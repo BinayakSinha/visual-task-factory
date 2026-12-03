@@ -1,0 +1,54 @@
+{
+ "chart": "line",
+ "level": 3,
+ "axis": "year",
+ "title": "Orders vs Revenue by year",
+ "categories": [
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023"
+ ],
+ "series": [
+  {
+   "name": "Orders",
+   "color": "red",
+   "values": [
+    51,
+    66,
+    70,
+    61,
+    32,
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "name": "Revenue",
+   "color": "blue",
+   "values": [
+    41,
+    48,
+    32,
+    25,
+    25,
+    47,
+    40,
+    59,
+    63
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": true,
+ "conflict": null
+}

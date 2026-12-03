@@ -1,0 +1,28 @@
+{
+ "id": "t00189a",
+ "pair_id": "t00189",
+ "seed": 2116481898,
+ "chart": "line",
+ "level": 2,
+ "qtype": "trend",
+ "params": {
+  "s": 0
+ },
+ "conflict": "misleading_title",
+ "question": "Between May and Oct, did Orders increase or decrease overall?",
+ "options": [
+  "Increased",
+  "Decreased"
+ ],
+ "answer_idx": 1,
+ "answer": "Decreased",
+ "gt_margin": 20,
+ "image": "tasks/t00189a/image.png",
+ "spec": "tasks/t00189a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 63.0,
+  "reasons": []
+ }
+}

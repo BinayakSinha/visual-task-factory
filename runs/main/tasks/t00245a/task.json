@@ -1,0 +1,33 @@
+{
+ "id": "t00245a",
+ "pair_id": "t00245",
+ "seed": 1081622282,
+ "chart": "bar",
+ "level": 2,
+ "qtype": "rank2_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which year has the second-highest Users?",
+ "options": [
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024"
+ ],
+ "answer_idx": 4,
+ "answer": "2022",
+ "gt_margin": 12,
+ "image": "tasks/t00245a/image.png",
+ "spec": "tasks/t00245a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 4,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

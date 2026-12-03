@@ -1,0 +1,31 @@
+{
+ "id": "t00235b",
+ "pair_id": "t00235",
+ "seed": 669638767,
+ "chart": "line",
+ "level": 3,
+ "qtype": "top_series_at",
+ "params": {
+  "c": 5
+ },
+ "conflict": null,
+ "question": "In 2021, which series has the highest value?",
+ "options": [
+  "Users",
+  "Revenue",
+  "Returns"
+ ],
+ "answer_idx": 0,
+ "answer": "Users",
+ "gt_margin": 12,
+ "image": "tasks/t00235b/image.png",
+ "spec": "tasks/t00235b/spec.json",
+ "verification": {
+  "status": "rejected",
+  "pixel_answer": null,
+  "margin_px": null,
+  "reasons": [
+   "occluded:s0@4"
+  ]
+ }
+}

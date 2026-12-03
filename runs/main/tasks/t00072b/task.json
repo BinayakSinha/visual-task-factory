@@ -1,0 +1,28 @@
+{
+ "id": "t00072b",
+ "pair_id": "t00072",
+ "seed": 1159380353,
+ "chart": "line",
+ "level": 1,
+ "qtype": "trend",
+ "params": {
+  "s": 0
+ },
+ "conflict": "misleading_title",
+ "question": "Between May and Jul, did Returns increase or decrease overall?",
+ "options": [
+  "Increased",
+  "Decreased"
+ ],
+ "answer_idx": 0,
+ "answer": "Increased",
+ "gt_margin": 12,
+ "image": "tasks/t00072b/image.png",
+ "spec": "tasks/t00072b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 0,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

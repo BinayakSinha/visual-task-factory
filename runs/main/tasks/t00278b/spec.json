@@ -1,0 +1,73 @@
+{
+ "chart": "bar",
+ "level": 3,
+ "axis": "product",
+ "title": "Orders vs Signups vs Users by product",
+ "categories": [
+  "Delta",
+  "Ember",
+  "Ion",
+  "Falcon",
+  "Helix",
+  "Bravo",
+  "Jade",
+  "Cobalt",
+  "Alpha",
+  "Granite"
+ ],
+ "series": [
+  {
+   "name": "Orders",
+   "color": "blue",
+   "values": [
+    86,
+    5,
+    62,
+    71,
+    95,
+    29,
+    11,
+    17,
+    26,
+    23
+   ]
+  },
+  {
+   "name": "Signups",
+   "color": "cyan",
+   "values": [
+    35,
+    86,
+    26,
+    44,
+    71,
+    80,
+    95,
+    74,
+    5,
+    59
+   ]
+  },
+  {
+   "name": "Users",
+   "color": "orange",
+   "values": [
+    41,
+    98,
+    32,
+    83,
+    83,
+    71,
+    74,
+    29,
+    14,
+    26
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": true,
+ "conflict": null
+}

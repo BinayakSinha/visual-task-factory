@@ -1,0 +1,31 @@
+{
+ "id": "t00035a",
+ "pair_id": "t00035",
+ "seed": 418461138,
+ "chart": "line",
+ "level": 2,
+ "qtype": "argmax_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which year has the highest Orders?",
+ "options": [
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019"
+ ],
+ "answer_idx": 1,
+ "answer": "2016",
+ "gt_margin": 3,
+ "image": "tasks/t00035a/image.png",
+ "spec": "tasks/t00035a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 9.0,
+  "reasons": []
+ }
+}

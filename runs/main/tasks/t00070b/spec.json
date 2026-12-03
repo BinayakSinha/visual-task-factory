@@ -1,0 +1,65 @@
+{
+ "chart": "bar",
+ "level": 3,
+ "axis": "product",
+ "title": "Revenue vs Orders vs Costs by product",
+ "categories": [
+  "Granite",
+  "Bravo",
+  "Jade",
+  "Delta",
+  "Ion",
+  "Falcon",
+  "Helix",
+  "Alpha"
+ ],
+ "series": [
+  {
+   "name": "Revenue",
+   "color": "cyan",
+   "values": [
+    14,
+    29,
+    17,
+    92,
+    44,
+    98,
+    38,
+    65
+   ]
+  },
+  {
+   "name": "Orders",
+   "color": "green",
+   "values": [
+    35,
+    20,
+    95,
+    32,
+    68,
+    44,
+    59,
+    41
+   ]
+  },
+  {
+   "name": "Costs",
+   "color": "purple",
+   "values": [
+    68,
+    65,
+    65,
+    20,
+    35,
+    38,
+    77,
+    95
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": true,
+ "conflict": null
+}

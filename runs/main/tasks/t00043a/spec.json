@@ -1,0 +1,48 @@
+{
+ "chart": "bar",
+ "level": 2,
+ "axis": "region",
+ "title": "Series comparison by region",
+ "categories": [
+  "Inland",
+  "North",
+  "South",
+  "East",
+  "Rural",
+  "Metro",
+  "West"
+ ],
+ "series": [
+  {
+   "name": "Cyan",
+   "color": "green",
+   "values": [
+    35,
+    71,
+    17,
+    5,
+    53,
+    11,
+    59
+   ]
+  },
+  {
+   "name": "Green",
+   "color": "cyan",
+   "values": [
+    29,
+    11,
+    35,
+    47,
+    5,
+    41,
+    83
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": "color_name_mismatch"
+}

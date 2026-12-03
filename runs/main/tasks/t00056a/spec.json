@@ -1,0 +1,29 @@
+{
+ "chart": "bar",
+ "level": 1,
+ "axis": "year",
+ "title": "Orders by year",
+ "categories": [
+  "2018",
+  "2019",
+  "2020",
+  "2021"
+ ],
+ "series": [
+  {
+   "name": "Orders",
+   "color": "orange",
+   "values": [
+    5,
+    41,
+    77,
+    53
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": true,
+ "rotate_labels": false,
+ "conflict": null
+}

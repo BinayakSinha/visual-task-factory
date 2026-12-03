@@ -1,0 +1,29 @@
+{
+ "id": "t00135",
+ "pair_id": null,
+ "seed": 289255805,
+ "chart": "line",
+ "level": 3,
+ "qtype": "always_above",
+ "params": {
+  "a": 1,
+  "b": 0
+ },
+ "conflict": null,
+ "question": "Is Costs above Orders in every year?",
+ "options": [
+  "Yes",
+  "No"
+ ],
+ "answer_idx": 1,
+ "answer": "No",
+ "gt_margin": 68,
+ "image": "tasks/t00135/image.png",
+ "spec": "tasks/t00135/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 215.0,
+  "reasons": []
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "chart": "bar",
+ "level": 1,
+ "axis": "month",
+ "title": "Orders by month",
+ "categories": [
+  "Jul",
+  "Aug",
+  "Sep"
+ ],
+ "series": [
+  {
+   "name": "Orders",
+   "color": "green",
+   "values": [
+    53,
+    5,
+    65
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": true,
+ "rotate_labels": false,
+ "conflict": null
+}

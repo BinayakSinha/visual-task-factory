@@ -1,0 +1,48 @@
+{
+ "chart": "line",
+ "level": 3,
+ "axis": "month",
+ "title": "Series comparison by month",
+ "categories": [
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug"
+ ],
+ "series": [
+  {
+   "name": "Blue",
+   "color": "orange",
+   "values": [
+    32,
+    17,
+    21,
+    19,
+    45,
+    60,
+    76
+   ]
+  },
+  {
+   "name": "Orange",
+   "color": "blue",
+   "values": [
+    38,
+    28,
+    26,
+    15,
+    11,
+    5,
+    5
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": "color_name_mismatch"
+}

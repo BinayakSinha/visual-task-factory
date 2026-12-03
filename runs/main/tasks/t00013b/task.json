@@ -1,0 +1,36 @@
+{
+ "id": "t00013b",
+ "pair_id": "t00013",
+ "seed": 300026767,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "argmin_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which product has the lowest Signups?",
+ "options": [
+  "Ember",
+  "Cobalt",
+  "Bravo",
+  "Jade",
+  "Ion",
+  "Granite",
+  "Falcon",
+  "Helix",
+  "Alpha",
+  "Delta"
+ ],
+ "answer_idx": 7,
+ "answer": "Helix",
+ "gt_margin": 6,
+ "image": "tasks/t00013b/image.png",
+ "spec": "tasks/t00013b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 7,
+  "margin_px": 19.0,
+  "reasons": []
+ }
+}

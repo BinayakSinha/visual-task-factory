@@ -1,0 +1,32 @@
+{
+ "id": "t00082b",
+ "pair_id": "t00082",
+ "seed": 1982966162,
+ "chart": "line",
+ "level": 2,
+ "qtype": "compare_pair",
+ "params": {
+  "s": 0,
+  "a": 6,
+  "b": 5
+ },
+ "conflict": null,
+ "question": "Is Users higher in 2023 than in 2022?",
+ "options": [
+  "Yes",
+  "No"
+ ],
+ "answer_idx": 0,
+ "answer": "Yes",
+ "gt_margin": 12,
+ "image": "tasks/t00082b/image.png",
+ "spec": "tasks/t00082b/spec.json",
+ "verification": {
+  "status": "rejected",
+  "pixel_answer": null,
+  "margin_px": null,
+  "reasons": [
+   "occluded:s0@4"
+  ]
+ }
+}

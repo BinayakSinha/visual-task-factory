@@ -1,0 +1,30 @@
+{
+ "id": "t00264b",
+ "pair_id": "t00264",
+ "seed": 740223519,
+ "chart": "bar",
+ "level": 1,
+ "qtype": "rank2_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which region has the second-highest Costs?",
+ "options": [
+  "South",
+  "Harbor",
+  "East",
+  "Inland"
+ ],
+ "answer_idx": 3,
+ "answer": "Inland",
+ "gt_margin": 12,
+ "image": "tasks/t00264b/image.png",
+ "spec": "tasks/t00264b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 3,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

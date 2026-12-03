@@ -1,0 +1,42 @@
+{
+ "chart": "line",
+ "level": 2,
+ "axis": "month",
+ "title": "Signups vs Returns by month",
+ "categories": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May"
+ ],
+ "series": [
+  {
+   "name": "Signups",
+   "color": "orange",
+   "values": [
+    28,
+    16,
+    38,
+    27,
+    40
+   ]
+  },
+  {
+   "name": "Returns",
+   "color": "red",
+   "values": [
+    63,
+    67,
+    63,
+    82,
+    73
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

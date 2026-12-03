@@ -1,0 +1,29 @@
+{
+ "id": "t00173b",
+ "pair_id": "t00173",
+ "seed": 629653099,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "top_series_at",
+ "params": {
+  "c": 1
+ },
+ "conflict": "color_name_mismatch",
+ "question": "In Mar, which series has the highest value?",
+ "options": [
+  "Green",
+  "Purple",
+  "Blue"
+ ],
+ "answer_idx": 1,
+ "answer": "Purple",
+ "gt_margin": 3,
+ "image": "tasks/t00173b/image.png",
+ "spec": "tasks/t00173b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 9.0,
+  "reasons": []
+ }
+}

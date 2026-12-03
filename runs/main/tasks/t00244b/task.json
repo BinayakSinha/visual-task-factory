@@ -1,0 +1,31 @@
+{
+ "id": "t00244b",
+ "pair_id": "t00244",
+ "seed": 120232146,
+ "chart": "bar",
+ "level": 1,
+ "qtype": "count_greater",
+ "params": {
+  "s": 0,
+  "c": 3
+ },
+ "conflict": null,
+ "question": "In how many other years is Signups higher than in 2022?",
+ "options": [
+  "0",
+  "1",
+  "2",
+  "3"
+ ],
+ "answer_idx": 1,
+ "answer": "1",
+ "gt_margin": 6,
+ "image": "tasks/t00244b/image.png",
+ "spec": "tasks/t00244b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 18.0,
+  "reasons": []
+ }
+}

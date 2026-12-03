@@ -1,0 +1,36 @@
+{
+ "id": "t00071a",
+ "pair_id": "t00071",
+ "seed": 401991735,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "argmin_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which month has the lowest Orders?",
+ "options": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct"
+ ],
+ "answer_idx": 5,
+ "answer": "Jun",
+ "gt_margin": 6,
+ "image": "tasks/t00071a/image.png",
+ "spec": "tasks/t00071a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 5,
+  "margin_px": 19.0,
+  "reasons": []
+ }
+}

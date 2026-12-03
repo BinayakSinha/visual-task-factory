@@ -1,0 +1,28 @@
+{
+ "id": "t00168a",
+ "pair_id": "t00168",
+ "seed": 2055665570,
+ "chart": "line",
+ "level": 3,
+ "qtype": "trend",
+ "params": {
+  "s": 1
+ },
+ "conflict": null,
+ "question": "Between 2015 and 2022, did Costs increase or decrease overall?",
+ "options": [
+  "Increased",
+  "Decreased"
+ ],
+ "answer_idx": 1,
+ "answer": "Decreased",
+ "gt_margin": 32,
+ "image": "tasks/t00168a/image.png",
+ "spec": "tasks/t00168a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 101.0,
+  "reasons": []
+ }
+}

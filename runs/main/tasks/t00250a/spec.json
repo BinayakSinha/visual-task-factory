@@ -1,0 +1,61 @@
+{
+ "chart": "bar",
+ "level": 3,
+ "axis": "year",
+ "title": "Returns vs Costs vs Signups by year",
+ "categories": [
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024"
+ ],
+ "series": [
+  {
+   "name": "Returns",
+   "color": "cyan",
+   "values": [
+    47,
+    83,
+    44,
+    71,
+    59,
+    8,
+    29
+   ]
+  },
+  {
+   "name": "Costs",
+   "color": "purple",
+   "values": [
+    89,
+    74,
+    65,
+    86,
+    53,
+    59,
+    17
+   ]
+  },
+  {
+   "name": "Signups",
+   "color": "green",
+   "values": [
+    35,
+    41,
+    89,
+    95,
+    77,
+    20,
+    53
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

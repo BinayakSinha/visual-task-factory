@@ -1,0 +1,33 @@
+{
+ "id": "t00103a",
+ "pair_id": "t00103",
+ "seed": 1783684941,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "argmax_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which product has the highest Orders?",
+ "options": [
+  "Helix",
+  "Jade",
+  "Ember",
+  "Granite",
+  "Delta",
+  "Bravo",
+  "Falcon"
+ ],
+ "answer_idx": 2,
+ "answer": "Ember",
+ "gt_margin": 6,
+ "image": "tasks/t00103a/image.png",
+ "spec": "tasks/t00103a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 2,
+  "margin_px": 19.0,
+  "reasons": []
+ }
+}

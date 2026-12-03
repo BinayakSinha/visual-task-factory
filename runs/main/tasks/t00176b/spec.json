@@ -1,0 +1,65 @@
+{
+ "chart": "line",
+ "level": 3,
+ "axis": "year",
+ "title": "Users fell steadily from 2016 to 2023",
+ "categories": [
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023"
+ ],
+ "series": [
+  {
+   "name": "Orders",
+   "color": "purple",
+   "values": [
+    45,
+    56,
+    70,
+    97,
+    100,
+    100,
+    100,
+    100
+   ]
+  },
+  {
+   "name": "Users",
+   "color": "blue",
+   "values": [
+    49,
+    26,
+    21,
+    46,
+    25,
+    25,
+    17,
+    61
+   ]
+  },
+  {
+   "name": "Costs",
+   "color": "green",
+   "values": [
+    66,
+    69,
+    70,
+    67,
+    63,
+    57,
+    68,
+    56
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": true,
+ "conflict": "misleading_title"
+}

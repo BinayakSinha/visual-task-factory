@@ -1,0 +1,33 @@
+{
+ "chart": "bar",
+ "level": 2,
+ "axis": "region",
+ "title": "Costs by region",
+ "categories": [
+  "Central",
+  "Metro",
+  "Coastal",
+  "South",
+  "North",
+  "Inland"
+ ],
+ "series": [
+  {
+   "name": "Costs",
+   "color": "green",
+   "values": [
+    47,
+    23,
+    89,
+    17,
+    83,
+    59
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

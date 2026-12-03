@@ -1,0 +1,35 @@
+{
+ "id": "t00033a",
+ "pair_id": "t00033",
+ "seed": 806899909,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "argmax_cat",
+ "params": {
+  "s": 1
+ },
+ "conflict": null,
+ "question": "Which product has the highest Costs?",
+ "options": [
+  "Granite",
+  "Helix",
+  "Jade",
+  "Delta",
+  "Bravo",
+  "Alpha",
+  "Cobalt",
+  "Falcon",
+  "Ion"
+ ],
+ "answer_idx": 2,
+ "answer": "Jade",
+ "gt_margin": 6,
+ "image": "tasks/t00033a/image.png",
+ "spec": "tasks/t00033a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 2,
+  "margin_px": 19.0,
+  "reasons": []
+ }
+}

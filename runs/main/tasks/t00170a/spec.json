@@ -1,0 +1,45 @@
+{
+ "chart": "bar",
+ "level": 2,
+ "axis": "region",
+ "title": "Costs vs Signups by region",
+ "categories": [
+  "Harbor",
+  "Central",
+  "North",
+  "Rural",
+  "Coastal",
+  "South"
+ ],
+ "series": [
+  {
+   "name": "Costs",
+   "color": "cyan",
+   "values": [
+    65,
+    77,
+    89,
+    23,
+    11,
+    53
+   ]
+  },
+  {
+   "name": "Signups",
+   "color": "red",
+   "values": [
+    95,
+    89,
+    47,
+    53,
+    17,
+    41
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

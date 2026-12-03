@@ -1,0 +1,31 @@
+{
+ "chart": "line",
+ "level": 1,
+ "axis": "year",
+ "title": "Orders fell steadily from 2018 to 2022",
+ "categories": [
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022"
+ ],
+ "series": [
+  {
+   "name": "Orders",
+   "color": "purple",
+   "values": [
+    44,
+    32,
+    5,
+    5,
+    56
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": "misleading_title"
+}

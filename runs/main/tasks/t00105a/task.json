@@ -1,0 +1,30 @@
+{
+ "id": "t00105a",
+ "pair_id": "t00105",
+ "seed": 1633982921,
+ "chart": "bar",
+ "level": 1,
+ "qtype": "compare_pair",
+ "params": {
+  "s": 0,
+  "a": 2,
+  "b": 1
+ },
+ "conflict": null,
+ "question": "Is Revenue higher in Bravo than in Delta?",
+ "options": [
+  "Yes",
+  "No"
+ ],
+ "answer_idx": 1,
+ "answer": "No",
+ "gt_margin": 72,
+ "image": "tasks/t00105a/image.png",
+ "spec": "tasks/t00105a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 226.0,
+  "reasons": []
+ }
+}

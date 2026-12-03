@@ -1,0 +1,30 @@
+{
+ "id": "t00163b",
+ "pair_id": "t00163",
+ "seed": 368871838,
+ "chart": "bar",
+ "level": 1,
+ "qtype": "argmax_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which product has the highest Orders?",
+ "options": [
+  "Cobalt",
+  "Falcon",
+  "Ember",
+  "Alpha"
+ ],
+ "answer_idx": 3,
+ "answer": "Alpha",
+ "gt_margin": 12,
+ "image": "tasks/t00163b/image.png",
+ "spec": "tasks/t00163b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 3,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "chart": "bar",
+ "level": 2,
+ "axis": "region",
+ "title": "Revenue vs Orders by region",
+ "categories": [
+  "South",
+  "Metro",
+  "Rural",
+  "East",
+  "Harbor",
+  "Coastal",
+  "Central"
+ ],
+ "series": [
+  {
+   "name": "Revenue",
+   "color": "red",
+   "values": [
+    11,
+    59,
+    35,
+    53,
+    77,
+    89,
+    5
+   ]
+  },
+  {
+   "name": "Orders",
+   "color": "purple",
+   "values": [
+    59,
+    11,
+    17,
+    83,
+    71,
+    23,
+    29
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

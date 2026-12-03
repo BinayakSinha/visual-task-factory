@@ -1,0 +1,29 @@
+{
+ "id": "t00142",
+ "pair_id": null,
+ "seed": 439717024,
+ "chart": "line",
+ "level": 3,
+ "qtype": "always_above",
+ "params": {
+  "a": 1,
+  "b": 0
+ },
+ "conflict": null,
+ "question": "Is Returns above Revenue in every year?",
+ "options": [
+  "Yes",
+  "No"
+ ],
+ "answer_idx": 1,
+ "answer": "No",
+ "gt_margin": 6,
+ "image": "tasks/t00142/image.png",
+ "spec": "tasks/t00142/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 19.0,
+  "reasons": []
+ }
+}

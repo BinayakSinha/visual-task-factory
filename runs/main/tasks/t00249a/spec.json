@@ -1,0 +1,42 @@
+{
+ "chart": "bar",
+ "level": 2,
+ "axis": "year",
+ "title": "Users vs Signups by year",
+ "categories": [
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024"
+ ],
+ "series": [
+  {
+   "name": "Users",
+   "color": "red",
+   "values": [
+    89,
+    65,
+    71,
+    29,
+    47
+   ]
+  },
+  {
+   "name": "Signups",
+   "color": "green",
+   "values": [
+    11,
+    95,
+    17,
+    83,
+    59
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

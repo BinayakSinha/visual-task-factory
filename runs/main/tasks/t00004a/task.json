@@ -1,0 +1,31 @@
+{
+ "id": "t00004a",
+ "pair_id": "t00004",
+ "seed": 311111475,
+ "chart": "bar",
+ "level": 2,
+ "qtype": "argmin_cat",
+ "params": {
+  "s": 1
+ },
+ "conflict": null,
+ "question": "Which month has the lowest Returns?",
+ "options": [
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul"
+ ],
+ "answer_idx": 3,
+ "answer": "Jun",
+ "gt_margin": 12,
+ "image": "tasks/t00004a/image.png",
+ "spec": "tasks/t00004a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 3,
+  "margin_px": 37.0,
+  "reasons": []
+ }
+}

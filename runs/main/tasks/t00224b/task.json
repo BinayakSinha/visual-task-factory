@@ -1,0 +1,32 @@
+{
+ "id": "t00224b",
+ "pair_id": "t00224",
+ "seed": 1723943246,
+ "chart": "bar",
+ "level": 2,
+ "qtype": "argmax_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which month has the highest Costs?",
+ "options": [
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug"
+ ],
+ "answer_idx": 3,
+ "answer": "Jun",
+ "gt_margin": 12,
+ "image": "tasks/t00224b/image.png",
+ "spec": "tasks/t00224b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 3,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

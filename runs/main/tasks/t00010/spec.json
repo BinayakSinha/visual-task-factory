@@ -1,0 +1,33 @@
+{
+ "chart": "bar",
+ "level": 2,
+ "axis": "region",
+ "title": "Users by region",
+ "categories": [
+  "Rural",
+  "East",
+  "Central",
+  "West",
+  "Harbor",
+  "Inland"
+ ],
+ "series": [
+  {
+   "name": "Users",
+   "color": "blue",
+   "values": [
+    29,
+    95,
+    41,
+    77,
+    59,
+    35
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

@@ -1,0 +1,32 @@
+{
+ "id": "t00288b",
+ "pair_id": "t00288",
+ "seed": 1114940395,
+ "chart": "bar",
+ "level": 2,
+ "qtype": "count_greater",
+ "params": {
+  "s": 0,
+  "c": 2
+ },
+ "conflict": null,
+ "question": "In how many other years is Signups higher than in 2018?",
+ "options": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "answer_idx": 1,
+ "answer": "1",
+ "gt_margin": 6,
+ "image": "tasks/t00288b/image.png",
+ "spec": "tasks/t00288b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 18.0,
+  "reasons": []
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "chart": "line",
+ "level": 2,
+ "axis": "year",
+ "title": "Costs vs Orders by year",
+ "categories": [
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022"
+ ],
+ "series": [
+  {
+   "name": "Costs",
+   "color": "cyan",
+   "values": [
+    26,
+    29,
+    45,
+    32,
+    27
+   ]
+  },
+  {
+   "name": "Orders",
+   "color": "blue",
+   "values": [
+    45,
+    27,
+    11,
+    20,
+    14
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

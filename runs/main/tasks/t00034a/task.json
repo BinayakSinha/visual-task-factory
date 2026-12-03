@@ -1,0 +1,32 @@
+{
+ "id": "t00034a",
+ "pair_id": "t00034",
+ "seed": 1599435267,
+ "chart": "bar",
+ "level": 2,
+ "qtype": "argmin_cat",
+ "params": {
+  "s": 1
+ },
+ "conflict": null,
+ "question": "Which month has the lowest Signups?",
+ "options": [
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep"
+ ],
+ "answer_idx": 3,
+ "answer": "Jul",
+ "gt_margin": 6,
+ "image": "tasks/t00034a/image.png",
+ "spec": "tasks/t00034a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 3,
+  "margin_px": 19.0,
+  "reasons": []
+ }
+}

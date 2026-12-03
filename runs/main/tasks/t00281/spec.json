@@ -1,0 +1,31 @@
+{
+ "chart": "bar",
+ "level": 2,
+ "axis": "month",
+ "title": "Returns by month",
+ "categories": [
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug"
+ ],
+ "series": [
+  {
+   "name": "Returns",
+   "color": "green",
+   "values": [
+    77,
+    35,
+    83,
+    65,
+    53
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

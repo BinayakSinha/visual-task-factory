@@ -1,0 +1,33 @@
+{
+ "id": "t00050b",
+ "pair_id": "t00050",
+ "seed": 1289560149,
+ "chart": "bar",
+ "level": 2,
+ "qtype": "argmin_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which product has the lowest Revenue?",
+ "options": [
+  "Delta",
+  "Cobalt",
+  "Bravo",
+  "Jade",
+  "Ember",
+  "Ion",
+  "Alpha"
+ ],
+ "answer_idx": 5,
+ "answer": "Ion",
+ "gt_margin": 12,
+ "image": "tasks/t00050b/image.png",
+ "spec": "tasks/t00050b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 5,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

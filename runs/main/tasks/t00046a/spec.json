@@ -1,0 +1,27 @@
+{
+ "chart": "bar",
+ "level": 1,
+ "axis": "month",
+ "title": "Users by month",
+ "categories": [
+  "Aug",
+  "Sep",
+  "Oct"
+ ],
+ "series": [
+  {
+   "name": "Users",
+   "color": "cyan",
+   "values": [
+    17,
+    89,
+    29
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": true,
+ "rotate_labels": false,
+ "conflict": null
+}

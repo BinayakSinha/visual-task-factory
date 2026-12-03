@@ -1,0 +1,73 @@
+{
+ "chart": "line",
+ "level": 3,
+ "axis": "year",
+ "title": "Series comparison by year",
+ "categories": [
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024"
+ ],
+ "series": [
+  {
+   "name": "Orange",
+   "color": "cyan",
+   "values": [
+    41,
+    29,
+    39,
+    56,
+    79,
+    62,
+    53,
+    66,
+    68,
+    66
+   ]
+  },
+  {
+   "name": "Green",
+   "color": "orange",
+   "values": [
+    64,
+    68,
+    89,
+    76,
+    85,
+    84,
+    81,
+    100,
+    89,
+    90
+   ]
+  },
+  {
+   "name": "Cyan",
+   "color": "green",
+   "values": [
+    76,
+    60,
+    66,
+    79,
+    78,
+    72,
+    73,
+    73,
+    96,
+    100
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": true,
+ "conflict": "color_name_mismatch"
+}

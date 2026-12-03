@@ -1,0 +1,27 @@
+{
+ "chart": "bar",
+ "level": 1,
+ "axis": "region",
+ "title": "Signups by region",
+ "categories": [
+  "Coastal",
+  "Rural",
+  "South"
+ ],
+ "series": [
+  {
+   "name": "Signups",
+   "color": "blue",
+   "values": [
+    17,
+    29,
+    89
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": true,
+ "rotate_labels": false,
+ "conflict": null
+}

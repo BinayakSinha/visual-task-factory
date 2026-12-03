@@ -1,0 +1,65 @@
+{
+ "chart": "line",
+ "level": 3,
+ "axis": "month",
+ "title": "Orders vs Users vs Revenue by month",
+ "categories": [
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct"
+ ],
+ "series": [
+  {
+   "name": "Orders",
+   "color": "cyan",
+   "values": [
+    43,
+    25,
+    26,
+    15,
+    5,
+    7,
+    5,
+    12
+   ]
+  },
+  {
+   "name": "Users",
+   "color": "red",
+   "values": [
+    74,
+    98,
+    84,
+    100,
+    100,
+    96,
+    100,
+    92
+   ]
+  },
+  {
+   "name": "Revenue",
+   "color": "orange",
+   "values": [
+    69,
+    65,
+    53,
+    65,
+    71,
+    31,
+    8,
+    5
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": true,
+ "conflict": null
+}

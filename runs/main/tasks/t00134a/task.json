@@ -1,0 +1,30 @@
+{
+ "id": "t00134a",
+ "pair_id": "t00134",
+ "seed": 818661757,
+ "chart": "line",
+ "level": 3,
+ "qtype": "compare_pair",
+ "params": {
+  "s": 1,
+  "a": 5,
+  "b": 6
+ },
+ "conflict": null,
+ "question": "Is Users higher in Jun than in Jul?",
+ "options": [
+  "Yes",
+  "No"
+ ],
+ "answer_idx": 0,
+ "answer": "Yes",
+ "gt_margin": 7,
+ "image": "tasks/t00134a/image.png",
+ "spec": "tasks/t00134a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 0,
+  "margin_px": 22.0,
+  "reasons": []
+ }
+}

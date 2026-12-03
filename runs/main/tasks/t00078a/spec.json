@@ -1,0 +1,31 @@
+{
+ "chart": "line",
+ "level": 2,
+ "axis": "month",
+ "title": "Users by month",
+ "categories": [
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep"
+ ],
+ "series": [
+  {
+   "name": "Users",
+   "color": "red",
+   "values": [
+    67,
+    56,
+    69,
+    65,
+    41
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

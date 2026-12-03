@@ -1,0 +1,73 @@
+{
+ "chart": "bar",
+ "level": 3,
+ "axis": "region",
+ "title": "Costs vs Revenue vs Returns by region",
+ "categories": [
+  "West",
+  "Rural",
+  "Metro",
+  "Central",
+  "North",
+  "Inland",
+  "East",
+  "Harbor",
+  "Coastal",
+  "South"
+ ],
+ "series": [
+  {
+   "name": "Costs",
+   "color": "red",
+   "values": [
+    62,
+    95,
+    89,
+    32,
+    38,
+    71,
+    23,
+    5,
+    56,
+    11
+   ]
+  },
+  {
+   "name": "Revenue",
+   "color": "orange",
+   "values": [
+    74,
+    17,
+    86,
+    14,
+    8,
+    41,
+    11,
+    65,
+    47,
+    74
+   ]
+  },
+  {
+   "name": "Returns",
+   "color": "green",
+   "values": [
+    89,
+    26,
+    68,
+    83,
+    71,
+    38,
+    32,
+    17,
+    92,
+    47
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": true,
+ "conflict": null
+}

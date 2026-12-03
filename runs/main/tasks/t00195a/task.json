@@ -1,0 +1,29 @@
+{
+ "id": "t00195a",
+ "pair_id": "t00195",
+ "seed": 1113145426,
+ "chart": "line",
+ "level": 3,
+ "qtype": "top_series_at",
+ "params": {
+  "c": 4
+ },
+ "conflict": null,
+ "question": "In 2019, which series has the highest value?",
+ "options": [
+  "Costs",
+  "Orders",
+  "Revenue"
+ ],
+ "answer_idx": 2,
+ "answer": "Revenue",
+ "gt_margin": 8,
+ "image": "tasks/t00195a/image.png",
+ "spec": "tasks/t00195a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 2,
+  "margin_px": 25.0,
+  "reasons": []
+ }
+}

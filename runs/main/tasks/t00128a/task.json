@@ -1,0 +1,35 @@
+{
+ "id": "t00128a",
+ "pair_id": "t00128",
+ "seed": 1713601028,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "count_greater",
+ "params": {
+  "s": 1,
+  "c": 7
+ },
+ "conflict": null,
+ "question": "In how many other years is Costs higher than in 2024?",
+ "options": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7"
+ ],
+ "answer_idx": 5,
+ "answer": "5",
+ "gt_margin": 3,
+ "image": "tasks/t00128a/image.png",
+ "spec": "tasks/t00128a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 5,
+  "margin_px": 9.0,
+  "reasons": []
+ }
+}

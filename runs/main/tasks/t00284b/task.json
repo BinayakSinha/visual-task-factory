@@ -1,0 +1,31 @@
+{
+ "id": "t00284b",
+ "pair_id": "t00284",
+ "seed": 1190502836,
+ "chart": "line",
+ "level": 2,
+ "qtype": "argmax_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which year has the highest Costs?",
+ "options": [
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021"
+ ],
+ "answer_idx": 4,
+ "answer": "2021",
+ "gt_margin": 12,
+ "image": "tasks/t00284b/image.png",
+ "spec": "tasks/t00284b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 4,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

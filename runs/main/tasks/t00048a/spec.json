@@ -1,0 +1,27 @@
+{
+ "chart": "line",
+ "level": 1,
+ "axis": "month",
+ "title": "Users fell steadily from Feb to Apr",
+ "categories": [
+  "Feb",
+  "Mar",
+  "Apr"
+ ],
+ "series": [
+  {
+   "name": "Users",
+   "color": "green",
+   "values": [
+    35,
+    59,
+    65
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": "misleading_title"
+}

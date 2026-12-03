@@ -1,0 +1,32 @@
+{
+ "id": "t00185a",
+ "pair_id": "t00185",
+ "seed": 1028162213,
+ "chart": "line",
+ "level": 3,
+ "qtype": "compare_pair",
+ "params": {
+  "s": 0,
+  "a": 7,
+  "b": 8
+ },
+ "conflict": null,
+ "question": "Is Revenue higher in Aug than in Sep?",
+ "options": [
+  "Yes",
+  "No"
+ ],
+ "answer_idx": 1,
+ "answer": "No",
+ "gt_margin": 0,
+ "image": "tasks/t00185a/image.png",
+ "spec": "tasks/t00185a/spec.json",
+ "verification": {
+  "status": "rejected",
+  "pixel_answer": null,
+  "margin_px": null,
+  "reasons": [
+   "tie_in_data"
+  ]
+ }
+}

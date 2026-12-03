@@ -1,0 +1,28 @@
+{
+ "id": "t00140b",
+ "pair_id": "t00140",
+ "seed": 1460519317,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "top_series_at",
+ "params": {
+  "c": 1
+ },
+ "conflict": null,
+ "question": "In Alpha, which series has the highest value?",
+ "options": [
+  "Revenue",
+  "Costs"
+ ],
+ "answer_idx": 1,
+ "answer": "Costs",
+ "gt_margin": 12,
+ "image": "tasks/t00140b/image.png",
+ "spec": "tasks/t00140b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

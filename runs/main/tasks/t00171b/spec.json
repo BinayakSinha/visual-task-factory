@@ -1,0 +1,54 @@
+{
+ "chart": "bar",
+ "level": 3,
+ "axis": "month",
+ "title": "Users vs Costs by month",
+ "categories": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep"
+ ],
+ "series": [
+  {
+   "name": "Users",
+   "color": "blue",
+   "values": [
+    38,
+    95,
+    20,
+    8,
+    80,
+    29,
+    62,
+    41,
+    65
+   ]
+  },
+  {
+   "name": "Costs",
+   "color": "purple",
+   "values": [
+    74,
+    98,
+    89,
+    20,
+    80,
+    47,
+    38,
+    95,
+    83
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": true,
+ "conflict": null
+}

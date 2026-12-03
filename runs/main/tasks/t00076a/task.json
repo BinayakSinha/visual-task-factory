@@ -1,0 +1,33 @@
+{
+ "id": "t00076a",
+ "pair_id": "t00076",
+ "seed": 1329753547,
+ "chart": "bar",
+ "level": 2,
+ "qtype": "argmax_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which product has the highest Signups?",
+ "options": [
+  "Helix",
+  "Alpha",
+  "Delta",
+  "Jade",
+  "Ember",
+  "Cobalt",
+  "Granite"
+ ],
+ "answer_idx": 2,
+ "answer": "Delta",
+ "gt_margin": 12,
+ "image": "tasks/t00076a/image.png",
+ "spec": "tasks/t00076a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 2,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

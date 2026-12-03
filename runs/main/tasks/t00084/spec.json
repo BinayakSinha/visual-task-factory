@@ -1,0 +1,42 @@
+{
+ "chart": "line",
+ "level": 2,
+ "axis": "month",
+ "title": "Users vs Revenue by month",
+ "categories": [
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul"
+ ],
+ "series": [
+  {
+   "name": "Users",
+   "color": "purple",
+   "values": [
+    69,
+    90,
+    94,
+    98,
+    100
+   ]
+  },
+  {
+   "name": "Revenue",
+   "color": "blue",
+   "values": [
+    54,
+    63,
+    66,
+    86,
+    77
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

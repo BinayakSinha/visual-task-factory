@@ -1,0 +1,35 @@
+{
+ "id": "t00141a",
+ "pair_id": "t00141",
+ "seed": 225810525,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "argmin_cat",
+ "params": {
+  "s": 2
+ },
+ "conflict": null,
+ "question": "Which region has the lowest Revenue?",
+ "options": [
+  "South",
+  "Central",
+  "East",
+  "Coastal",
+  "Inland",
+  "Metro",
+  "Rural",
+  "Harbor",
+  "North"
+ ],
+ "answer_idx": 8,
+ "answer": "North",
+ "gt_margin": 21,
+ "image": "tasks/t00141a/image.png",
+ "spec": "tasks/t00141a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 8,
+  "margin_px": 66.0,
+  "reasons": []
+ }
+}

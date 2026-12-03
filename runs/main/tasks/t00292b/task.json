@@ -1,0 +1,28 @@
+{
+ "id": "t00292b",
+ "pair_id": "t00292",
+ "seed": 1789442528,
+ "chart": "line",
+ "level": 2,
+ "qtype": "top_series_at",
+ "params": {
+  "c": 2
+ },
+ "conflict": null,
+ "question": "In 2020, which series has the highest value?",
+ "options": [
+  "Costs",
+  "Orders"
+ ],
+ "answer_idx": 1,
+ "answer": "Orders",
+ "gt_margin": 12,
+ "image": "tasks/t00292b/image.png",
+ "spec": "tasks/t00292b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

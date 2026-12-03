@@ -1,0 +1,33 @@
+{
+ "id": "t00005a",
+ "pair_id": "t00005",
+ "seed": 404285457,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "argmax_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which region has the highest Signups?",
+ "options": [
+  "Central",
+  "South",
+  "Rural",
+  "North",
+  "Inland",
+  "Harbor",
+  "Coastal"
+ ],
+ "answer_idx": 4,
+ "answer": "Inland",
+ "gt_margin": 27,
+ "image": "tasks/t00005a/image.png",
+ "spec": "tasks/t00005a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 4,
+  "margin_px": 85.0,
+  "reasons": []
+ }
+}

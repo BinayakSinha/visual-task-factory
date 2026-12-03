@@ -1,0 +1,27 @@
+{
+ "chart": "line",
+ "level": 1,
+ "axis": "month",
+ "title": "Revenue by month",
+ "categories": [
+  "Mar",
+  "Apr",
+  "May"
+ ],
+ "series": [
+  {
+   "name": "Revenue",
+   "color": "orange",
+   "values": [
+    60,
+    55,
+    46
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

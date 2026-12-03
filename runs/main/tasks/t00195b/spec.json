@@ -1,0 +1,61 @@
+{
+ "chart": "line",
+ "level": 3,
+ "axis": "year",
+ "title": "Costs vs Orders vs Revenue by year",
+ "categories": [
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021"
+ ],
+ "series": [
+  {
+   "name": "Costs",
+   "color": "cyan",
+   "values": [
+    45,
+    45,
+    48,
+    71,
+    69,
+    44,
+    43
+   ]
+  },
+  {
+   "name": "Orders",
+   "color": "blue",
+   "values": [
+    53,
+    27,
+    23,
+    17,
+    14,
+    5,
+    5
+   ]
+  },
+  {
+   "name": "Revenue",
+   "color": "orange",
+   "values": [
+    54,
+    47,
+    50,
+    43,
+    57,
+    48,
+    52
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

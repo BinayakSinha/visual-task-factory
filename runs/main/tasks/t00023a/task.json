@@ -1,0 +1,28 @@
+{
+ "id": "t00023a",
+ "pair_id": "t00023",
+ "seed": 949539216,
+ "chart": "line",
+ "level": 2,
+ "qtype": "trend",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Between Feb and Aug, did Orders increase or decrease overall?",
+ "options": [
+  "Increased",
+  "Decreased"
+ ],
+ "answer_idx": 1,
+ "answer": "Decreased",
+ "gt_margin": 58,
+ "image": "tasks/t00023a/image.png",
+ "spec": "tasks/t00023a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 183.0,
+  "reasons": []
+ }
+}

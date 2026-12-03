@@ -1,0 +1,54 @@
+{
+ "chart": "bar",
+ "level": 3,
+ "axis": "product",
+ "title": "Orders vs Costs by product",
+ "categories": [
+  "Granite",
+  "Helix",
+  "Jade",
+  "Delta",
+  "Bravo",
+  "Alpha",
+  "Cobalt",
+  "Falcon",
+  "Ion"
+ ],
+ "series": [
+  {
+   "name": "Orders",
+   "color": "purple",
+   "values": [
+    83,
+    56,
+    41,
+    32,
+    89,
+    92,
+    8,
+    50,
+    59
+   ]
+  },
+  {
+   "name": "Costs",
+   "color": "cyan",
+   "values": [
+    35,
+    71,
+    80,
+    74,
+    50,
+    65,
+    32,
+    47,
+    53
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": true,
+ "conflict": null
+}

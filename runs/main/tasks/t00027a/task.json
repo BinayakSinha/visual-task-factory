@@ -1,0 +1,35 @@
+{
+ "id": "t00027a",
+ "pair_id": "t00027",
+ "seed": 1800188482,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "argmin_cat",
+ "params": {
+  "s": 1
+ },
+ "conflict": null,
+ "question": "Which region has the lowest Signups?",
+ "options": [
+  "Inland",
+  "South",
+  "Central",
+  "Metro",
+  "Harbor",
+  "West",
+  "Coastal",
+  "East",
+  "Rural"
+ ],
+ "answer_idx": 5,
+ "answer": "West",
+ "gt_margin": 24,
+ "image": "tasks/t00027a/image.png",
+ "spec": "tasks/t00027a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 5,
+  "margin_px": 76.0,
+  "reasons": []
+ }
+}

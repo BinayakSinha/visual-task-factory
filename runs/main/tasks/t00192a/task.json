@@ -1,0 +1,30 @@
+{
+ "id": "t00192a",
+ "pair_id": "t00192",
+ "seed": 119988828,
+ "chart": "line",
+ "level": 1,
+ "qtype": "compare_pair",
+ "params": {
+  "s": 0,
+  "a": 0,
+  "b": 4
+ },
+ "conflict": null,
+ "question": "Is Revenue higher in 2017 than in 2021?",
+ "options": [
+  "Yes",
+  "No"
+ ],
+ "answer_idx": 0,
+ "answer": "Yes",
+ "gt_margin": 23,
+ "image": "tasks/t00192a/image.png",
+ "spec": "tasks/t00192a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 0,
+  "margin_px": 72.0,
+  "reasons": []
+ }
+}

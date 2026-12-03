@@ -1,0 +1,28 @@
+{
+ "id": "t00000b",
+ "pair_id": "t00000",
+ "seed": 1390851128,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "top_series_at",
+ "params": {
+  "c": 2
+ },
+ "conflict": null,
+ "question": "In Coastal, which series has the highest value?",
+ "options": [
+  "Users",
+  "Returns"
+ ],
+ "answer_idx": 1,
+ "answer": "Returns",
+ "gt_margin": 12,
+ "image": "tasks/t00000b/image.png",
+ "spec": "tasks/t00000b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

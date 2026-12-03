@@ -1,0 +1,33 @@
+{
+ "id": "t00067a",
+ "pair_id": "t00067",
+ "seed": 1504004731,
+ "chart": "bar",
+ "level": 2,
+ "qtype": "count_greater",
+ "params": {
+  "s": 0,
+  "c": 5
+ },
+ "conflict": null,
+ "question": "In how many other regions is Returns higher than in Inland?",
+ "options": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "answer_idx": 2,
+ "answer": "2",
+ "gt_margin": 12,
+ "image": "tasks/t00067a/image.png",
+ "spec": "tasks/t00067a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 2,
+  "margin_px": 37.0,
+  "reasons": []
+ }
+}

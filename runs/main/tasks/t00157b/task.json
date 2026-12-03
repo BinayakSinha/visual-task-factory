@@ -1,0 +1,33 @@
+{
+ "id": "t00157b",
+ "pair_id": "t00157",
+ "seed": 495439555,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "argmin_cat",
+ "params": {
+  "s": 2
+ },
+ "conflict": null,
+ "question": "Which year has the lowest Users?",
+ "options": [
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022"
+ ],
+ "answer_idx": 5,
+ "answer": "2021",
+ "gt_margin": 9,
+ "image": "tasks/t00157b/image.png",
+ "spec": "tasks/t00157b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 5,
+  "margin_px": 28.0,
+  "reasons": []
+ }
+}

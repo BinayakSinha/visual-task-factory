@@ -1,0 +1,28 @@
+{
+ "id": "t00233b",
+ "pair_id": "t00233",
+ "seed": 2037347501,
+ "chart": "line",
+ "level": 3,
+ "qtype": "trend",
+ "params": {
+  "s": 1
+ },
+ "conflict": "misleading_title",
+ "question": "Between Feb and Sep, did Orders increase or decrease overall?",
+ "options": [
+  "Increased",
+  "Decreased"
+ ],
+ "answer_idx": 1,
+ "answer": "Decreased",
+ "gt_margin": 12,
+ "image": "tasks/t00233b/image.png",
+ "spec": "tasks/t00233b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 36.0,
+  "reasons": []
+ }
+}

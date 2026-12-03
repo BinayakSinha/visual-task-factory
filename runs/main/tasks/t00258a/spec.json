@@ -1,0 +1,73 @@
+{
+ "chart": "bar",
+ "level": 3,
+ "axis": "region",
+ "title": "Orders vs Users vs Costs by region",
+ "categories": [
+  "East",
+  "South",
+  "Metro",
+  "Coastal",
+  "Harbor",
+  "North",
+  "Central",
+  "West",
+  "Inland",
+  "Rural"
+ ],
+ "series": [
+  {
+   "name": "Orders",
+   "color": "orange",
+   "values": [
+    59,
+    44,
+    89,
+    20,
+    77,
+    29,
+    86,
+    11,
+    95,
+    74
+   ]
+  },
+  {
+   "name": "Users",
+   "color": "green",
+   "values": [
+    17,
+    14,
+    38,
+    50,
+    23,
+    53,
+    98,
+    5,
+    47,
+    71
+   ]
+  },
+  {
+   "name": "Costs",
+   "color": "red",
+   "values": [
+    20,
+    71,
+    77,
+    98,
+    5,
+    35,
+    8,
+    68,
+    53,
+    29
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": true,
+ "conflict": null
+}

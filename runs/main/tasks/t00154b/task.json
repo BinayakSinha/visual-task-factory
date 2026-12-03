@@ -1,0 +1,34 @@
+{
+ "id": "t00154b",
+ "pair_id": "t00154",
+ "seed": 1564070056,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "argmin_cat",
+ "params": {
+  "s": 1
+ },
+ "conflict": null,
+ "question": "Which month has the lowest Revenue?",
+ "options": [
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct"
+ ],
+ "answer_idx": 6,
+ "answer": "Sep",
+ "gt_margin": 12,
+ "image": "tasks/t00154b/image.png",
+ "spec": "tasks/t00154b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 6,
+  "margin_px": 37.0,
+  "reasons": []
+ }
+}

@@ -1,0 +1,29 @@
+{
+ "id": "t00055a",
+ "pair_id": "t00055",
+ "seed": 314395342,
+ "chart": "bar",
+ "level": 1,
+ "qtype": "argmin_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which region has the lowest Signups?",
+ "options": [
+  "Coastal",
+  "Rural",
+  "South"
+ ],
+ "answer_idx": 0,
+ "answer": "Coastal",
+ "gt_margin": 12,
+ "image": "tasks/t00055a/image.png",
+ "spec": "tasks/t00055a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 0,
+  "margin_px": 37.0,
+  "reasons": []
+ }
+}

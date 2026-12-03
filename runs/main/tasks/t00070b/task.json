@@ -1,0 +1,34 @@
+{
+ "id": "t00070b",
+ "pair_id": "t00070",
+ "seed": 295334609,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "rank2_cat",
+ "params": {
+  "s": 2
+ },
+ "conflict": null,
+ "question": "Which product has the second-highest Costs?",
+ "options": [
+  "Granite",
+  "Bravo",
+  "Jade",
+  "Delta",
+  "Ion",
+  "Falcon",
+  "Helix",
+  "Alpha"
+ ],
+ "answer_idx": 6,
+ "answer": "Helix",
+ "gt_margin": 9,
+ "image": "tasks/t00070b/image.png",
+ "spec": "tasks/t00070b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 6,
+  "margin_px": 28.0,
+  "reasons": []
+ }
+}

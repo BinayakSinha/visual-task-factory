@@ -1,0 +1,35 @@
+{
+ "chart": "bar",
+ "level": 2,
+ "axis": "year",
+ "title": "Costs by year",
+ "categories": [
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024"
+ ],
+ "series": [
+  {
+   "name": "Costs",
+   "color": "red",
+   "values": [
+    41,
+    47,
+    17,
+    71,
+    89,
+    77,
+    35
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

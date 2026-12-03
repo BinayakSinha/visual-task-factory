@@ -1,0 +1,29 @@
+{
+ "id": "t00148b",
+ "pair_id": "t00148",
+ "seed": 302003101,
+ "chart": "line",
+ "level": 3,
+ "qtype": "top_series_at",
+ "params": {
+  "c": 0
+ },
+ "conflict": "color_name_mismatch",
+ "question": "In 2015, which series has the highest value?",
+ "options": [
+  "Orange",
+  "Green",
+  "Cyan"
+ ],
+ "answer_idx": 2,
+ "answer": "Cyan",
+ "gt_margin": 12,
+ "image": "tasks/t00148b/image.png",
+ "spec": "tasks/t00148b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 2,
+  "margin_px": 37.0,
+  "reasons": []
+ }
+}

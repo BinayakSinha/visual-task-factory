@@ -1,0 +1,30 @@
+{
+ "id": "t00178a",
+ "pair_id": "t00178",
+ "seed": 1574963607,
+ "chart": "bar",
+ "level": 1,
+ "qtype": "compare_pair",
+ "params": {
+  "s": 0,
+  "a": 2,
+  "b": 0
+ },
+ "conflict": null,
+ "question": "Is Orders higher in Sep than in Jul?",
+ "options": [
+  "Yes",
+  "No"
+ ],
+ "answer_idx": 1,
+ "answer": "No",
+ "gt_margin": 24,
+ "image": "tasks/t00178a/image.png",
+ "spec": "tasks/t00178a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 76.0,
+  "reasons": []
+ }
+}

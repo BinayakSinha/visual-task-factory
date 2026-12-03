@@ -1,0 +1,30 @@
+{
+ "id": "t00116a",
+ "pair_id": "t00116",
+ "seed": 1128488133,
+ "chart": "line",
+ "level": 3,
+ "qtype": "trend",
+ "params": {
+  "s": 0
+ },
+ "conflict": "misleading_title",
+ "question": "Between 2018 and 2024, did Signups increase or decrease overall?",
+ "options": [
+  "Increased",
+  "Decreased"
+ ],
+ "answer_idx": 1,
+ "answer": "Decreased",
+ "gt_margin": 28,
+ "image": "tasks/t00116a/image.png",
+ "spec": "tasks/t00116a/spec.json",
+ "verification": {
+  "status": "rejected",
+  "pixel_answer": null,
+  "margin_px": null,
+  "reasons": [
+   "occluded:s0@6"
+  ]
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "chart": "bar",
+ "level": 3,
+ "axis": "product",
+ "title": "Orders vs Returns by product",
+ "categories": [
+  "Helix",
+  "Jade",
+  "Ember",
+  "Granite",
+  "Delta",
+  "Bravo",
+  "Falcon"
+ ],
+ "series": [
+  {
+   "name": "Orders",
+   "color": "blue",
+   "values": [
+    80,
+    53,
+    68,
+    26,
+    32,
+    62,
+    47
+   ]
+  },
+  {
+   "name": "Returns",
+   "color": "purple",
+   "values": [
+    56,
+    92,
+    62,
+    74,
+    86,
+    89,
+    29
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

@@ -1,0 +1,42 @@
+{
+ "chart": "bar",
+ "level": 2,
+ "axis": "region",
+ "title": "Orders vs Signups by region",
+ "categories": [
+  "Central",
+  "Coastal",
+  "Rural",
+  "Harbor",
+  "West"
+ ],
+ "series": [
+  {
+   "name": "Orders",
+   "color": "red",
+   "values": [
+    53,
+    11,
+    89,
+    83,
+    5
+   ]
+  },
+  {
+   "name": "Signups",
+   "color": "green",
+   "values": [
+    89,
+    41,
+    17,
+    83,
+    35
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

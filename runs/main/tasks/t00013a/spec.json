@@ -1,0 +1,73 @@
+{
+ "chart": "bar",
+ "level": 3,
+ "axis": "product",
+ "title": "Signups vs Revenue vs Orders by product",
+ "categories": [
+  "Ember",
+  "Cobalt",
+  "Bravo",
+  "Jade",
+  "Ion",
+  "Granite",
+  "Falcon",
+  "Helix",
+  "Alpha",
+  "Delta"
+ ],
+ "series": [
+  {
+   "name": "Signups",
+   "color": "red",
+   "values": [
+    14,
+    74,
+    41,
+    68,
+    23,
+    98,
+    47,
+    17,
+    44,
+    32
+   ]
+  },
+  {
+   "name": "Revenue",
+   "color": "purple",
+   "values": [
+    41,
+    20,
+    11,
+    47,
+    50,
+    23,
+    29,
+    83,
+    98,
+    77
+   ]
+  },
+  {
+   "name": "Orders",
+   "color": "cyan",
+   "values": [
+    17,
+    98,
+    5,
+    95,
+    65,
+    44,
+    14,
+    53,
+    26,
+    62
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": true,
+ "conflict": null
+}

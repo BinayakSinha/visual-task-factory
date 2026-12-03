@@ -1,0 +1,27 @@
+{
+ "chart": "line",
+ "level": 1,
+ "axis": "year",
+ "title": "Signups fell steadily from 2016 to 2018",
+ "categories": [
+  "2016",
+  "2017",
+  "2018"
+ ],
+ "series": [
+  {
+   "name": "Signups",
+   "color": "orange",
+   "values": [
+    72,
+    65,
+    84
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": "misleading_title"
+}

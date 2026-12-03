@@ -1,0 +1,31 @@
+{
+ "chart": "bar",
+ "level": 1,
+ "axis": "product",
+ "title": "Revenue by product",
+ "categories": [
+  "Ion",
+  "Delta",
+  "Bravo",
+  "Granite",
+  "Ember"
+ ],
+ "series": [
+  {
+   "name": "Revenue",
+   "color": "green",
+   "values": [
+    53,
+    41,
+    17,
+    65,
+    5
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": true,
+ "rotate_labels": false,
+ "conflict": null
+}

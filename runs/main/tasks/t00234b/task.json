@@ -1,0 +1,32 @@
+{
+ "id": "t00234b",
+ "pair_id": "t00234",
+ "seed": 1504988818,
+ "chart": "bar",
+ "level": 2,
+ "qtype": "count_greater",
+ "params": {
+  "s": 0,
+  "c": 2
+ },
+ "conflict": null,
+ "question": "In how many other months is Users higher than in Apr?",
+ "options": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "answer_idx": 1,
+ "answer": "1",
+ "gt_margin": 6,
+ "image": "tasks/t00234b/image.png",
+ "spec": "tasks/t00234b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 19.0,
+  "reasons": []
+ }
+}

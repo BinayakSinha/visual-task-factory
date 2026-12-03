@@ -1,0 +1,31 @@
+{
+ "chart": "line",
+ "level": 2,
+ "axis": "year",
+ "title": "Orders by year",
+ "categories": [
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019"
+ ],
+ "series": [
+  {
+   "name": "Orders",
+   "color": "cyan",
+   "values": [
+    49,
+    52,
+    35,
+    64,
+    38
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

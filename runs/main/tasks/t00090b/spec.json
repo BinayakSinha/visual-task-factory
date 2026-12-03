@@ -1,0 +1,31 @@
+{
+ "chart": "bar",
+ "level": 1,
+ "axis": "product",
+ "title": "Signups by product",
+ "categories": [
+  "Granite",
+  "Bravo",
+  "Helix",
+  "Jade",
+  "Delta"
+ ],
+ "series": [
+  {
+   "name": "Signups",
+   "color": "purple",
+   "values": [
+    41,
+    47,
+    17,
+    5,
+    65
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": true,
+ "rotate_labels": false,
+ "conflict": null
+}

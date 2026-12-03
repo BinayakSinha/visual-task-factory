@@ -1,0 +1,36 @@
+{
+ "id": "t00222a",
+ "pair_id": "t00222",
+ "seed": 1700113406,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "rank2_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which month has the second-highest Returns?",
+ "options": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct"
+ ],
+ "answer_idx": 8,
+ "answer": "Sep",
+ "gt_margin": 3,
+ "image": "tasks/t00222a/image.png",
+ "spec": "tasks/t00222a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 8,
+  "margin_px": 9.0,
+  "reasons": []
+ }
+}

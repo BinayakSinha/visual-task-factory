@@ -1,0 +1,31 @@
+{
+ "chart": "bar",
+ "level": 2,
+ "axis": "year",
+ "title": "Signups by year",
+ "categories": [
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020"
+ ],
+ "series": [
+  {
+   "name": "Signups",
+   "color": "blue",
+   "values": [
+    53,
+    5,
+    59,
+    89,
+    41
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

@@ -1,0 +1,30 @@
+{
+ "id": "t00226a",
+ "pair_id": "t00226",
+ "seed": 682281553,
+ "chart": "line",
+ "level": 2,
+ "qtype": "compare_pair",
+ "params": {
+  "s": 0,
+  "a": 5,
+  "b": 2
+ },
+ "conflict": null,
+ "question": "Is Signups higher in Oct than in Jul?",
+ "options": [
+  "Yes",
+  "No"
+ ],
+ "answer_idx": 1,
+ "answer": "No",
+ "gt_margin": 5,
+ "image": "tasks/t00226a/image.png",
+ "spec": "tasks/t00226a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 16.0,
+  "reasons": []
+ }
+}

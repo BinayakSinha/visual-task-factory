@@ -1,0 +1,32 @@
+{
+ "id": "t00219b",
+ "pair_id": "t00219",
+ "seed": 1863693997,
+ "chart": "bar",
+ "level": 2,
+ "qtype": "count_greater",
+ "params": {
+  "s": 0,
+  "c": 2
+ },
+ "conflict": null,
+ "question": "In how many other products is Revenue higher than in Cobalt?",
+ "options": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "answer_idx": 1,
+ "answer": "1",
+ "gt_margin": 6,
+ "image": "tasks/t00219b/image.png",
+ "spec": "tasks/t00219b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 18.0,
+  "reasons": []
+ }
+}

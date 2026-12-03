@@ -1,0 +1,28 @@
+{
+ "id": "t00205a",
+ "pair_id": "t00205",
+ "seed": 2018978166,
+ "chart": "line",
+ "level": 1,
+ "qtype": "trend",
+ "params": {
+  "s": 0
+ },
+ "conflict": "misleading_title",
+ "question": "Between 2018 and 2022, did Orders increase or decrease overall?",
+ "options": [
+  "Increased",
+  "Decreased"
+ ],
+ "answer_idx": 1,
+ "answer": "Decreased",
+ "gt_margin": 39,
+ "image": "tasks/t00205a/image.png",
+ "spec": "tasks/t00205a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 123.0,
+  "reasons": []
+ }
+}

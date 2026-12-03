@@ -1,0 +1,48 @@
+{
+ "chart": "bar",
+ "level": 2,
+ "axis": "region",
+ "title": "Signups vs Users by region",
+ "categories": [
+  "West",
+  "East",
+  "Rural",
+  "North",
+  "Coastal",
+  "South",
+  "Inland"
+ ],
+ "series": [
+  {
+   "name": "Signups",
+   "color": "orange",
+   "values": [
+    35,
+    41,
+    77,
+    71,
+    29,
+    65,
+    47
+   ]
+  },
+  {
+   "name": "Users",
+   "color": "green",
+   "values": [
+    59,
+    35,
+    83,
+    95,
+    5,
+    47,
+    41
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

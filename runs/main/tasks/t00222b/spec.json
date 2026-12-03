@@ -1,0 +1,57 @@
+{
+ "chart": "bar",
+ "level": 3,
+ "axis": "month",
+ "title": "Returns vs Revenue by month",
+ "categories": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct"
+ ],
+ "series": [
+  {
+   "name": "Returns",
+   "color": "purple",
+   "values": [
+    20,
+    50,
+    47,
+    14,
+    35,
+    80,
+    29,
+    71,
+    59,
+    59
+   ]
+  },
+  {
+   "name": "Revenue",
+   "color": "red",
+   "values": [
+    47,
+    5,
+    50,
+    98,
+    32,
+    77,
+    41,
+    83,
+    44,
+    14
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": true,
+ "conflict": null
+}

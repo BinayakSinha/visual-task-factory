@@ -1,0 +1,30 @@
+{
+ "id": "t00117a",
+ "pair_id": "t00117",
+ "seed": 1210883260,
+ "chart": "bar",
+ "level": 1,
+ "qtype": "compare_pair",
+ "params": {
+  "s": 0,
+  "a": 0,
+  "b": 2
+ },
+ "conflict": null,
+ "question": "Is Returns higher in Delta than in Cobalt?",
+ "options": [
+  "Yes",
+  "No"
+ ],
+ "answer_idx": 1,
+ "answer": "No",
+ "gt_margin": 60,
+ "image": "tasks/t00117a/image.png",
+ "spec": "tasks/t00117a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 189.0,
+  "reasons": []
+ }
+}

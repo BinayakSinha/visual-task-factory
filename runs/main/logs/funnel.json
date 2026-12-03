@@ -1,0 +1,25 @@
+{
+ "verified": 536,
+ "after_blind_filter": 509,
+ "after_balancing": 491,
+ "majority_answer_rate_before": {
+  "always_above": 0.5,
+  "argmax_cat": 0.205,
+  "argmin_cat": 0.258,
+  "compare_pair": 0.5,
+  "count_greater": 0.267,
+  "rank2_cat": 0.222,
+  "top_series_at": 0.473,
+  "trend": 0.5
+ },
+ "majority_answer_rate_after": {
+  "always_above": 0.5,
+  "argmax_cat": 0.206,
+  "argmin_cat": 0.258,
+  "compare_pair": 0.5,
+  "count_greater": 0.259,
+  "rank2_cat": 0.222,
+  "top_series_at": 0.472,
+  "trend": 0.5
+ }
+}

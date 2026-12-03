@@ -1,0 +1,36 @@
+{
+ "id": "t00058a",
+ "pair_id": "t00058",
+ "seed": 708506836,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "argmax_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which product has the highest Orders?",
+ "options": [
+  "Delta",
+  "Bravo",
+  "Jade",
+  "Granite",
+  "Alpha",
+  "Helix",
+  "Falcon",
+  "Cobalt",
+  "Ion",
+  "Ember"
+ ],
+ "answer_idx": 3,
+ "answer": "Granite",
+ "gt_margin": 15,
+ "image": "tasks/t00058a/image.png",
+ "spec": "tasks/t00058a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 3,
+  "margin_px": 48.0,
+  "reasons": []
+ }
+}

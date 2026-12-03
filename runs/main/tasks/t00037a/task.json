@@ -1,0 +1,30 @@
+{
+ "id": "t00037a",
+ "pair_id": "t00037",
+ "seed": 255985076,
+ "chart": "line",
+ "level": 3,
+ "qtype": "trend",
+ "params": {
+  "s": 1
+ },
+ "conflict": null,
+ "question": "Between Mar and Oct, did Users increase or decrease overall?",
+ "options": [
+  "Increased",
+  "Decreased"
+ ],
+ "answer_idx": 1,
+ "answer": "Decreased",
+ "gt_margin": 0,
+ "image": "tasks/t00037a/image.png",
+ "spec": "tasks/t00037a/spec.json",
+ "verification": {
+  "status": "rejected",
+  "pixel_answer": null,
+  "margin_px": null,
+  "reasons": [
+   "tie_in_data"
+  ]
+ }
+}

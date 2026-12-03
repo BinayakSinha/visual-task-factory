@@ -1,0 +1,45 @@
+{
+ "chart": "line",
+ "level": 2,
+ "axis": "month",
+ "title": "Returns fell steadily from Apr to Sep",
+ "categories": [
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep"
+ ],
+ "series": [
+  {
+   "name": "Returns",
+   "color": "blue",
+   "values": [
+    71,
+    82,
+    79,
+    73,
+    79,
+    100
+   ]
+  },
+  {
+   "name": "Orders",
+   "color": "red",
+   "values": [
+    41,
+    45,
+    48,
+    35,
+    27,
+    27
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": "misleading_title"
+}

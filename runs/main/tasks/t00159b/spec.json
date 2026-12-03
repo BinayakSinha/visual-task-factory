@@ -1,0 +1,31 @@
+{
+ "chart": "bar",
+ "level": 1,
+ "axis": "region",
+ "title": "Revenue by region",
+ "categories": [
+  "West",
+  "Harbor",
+  "North",
+  "Coastal",
+  "East"
+ ],
+ "series": [
+  {
+   "name": "Revenue",
+   "color": "green",
+   "values": [
+    53,
+    41,
+    53,
+    65,
+    89
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": true,
+ "rotate_labels": false,
+ "conflict": null
+}

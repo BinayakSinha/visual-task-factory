@@ -1,0 +1,29 @@
+{
+ "id": "t00123a",
+ "pair_id": "t00123",
+ "seed": 538981926,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "top_series_at",
+ "params": {
+  "c": 5
+ },
+ "conflict": "color_name_mismatch",
+ "question": "In Jun, which series has the highest value?",
+ "options": [
+  "Purple",
+  "Cyan",
+  "Red"
+ ],
+ "answer_idx": 1,
+ "answer": "Cyan",
+ "gt_margin": 9,
+ "image": "tasks/t00123a/image.png",
+ "spec": "tasks/t00123a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 28.0,
+  "reasons": []
+ }
+}

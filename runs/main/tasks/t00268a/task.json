@@ -1,0 +1,28 @@
+{
+ "id": "t00268a",
+ "pair_id": "t00268",
+ "seed": 265236938,
+ "chart": "line",
+ "level": 3,
+ "qtype": "trend",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Between 2016 and 2024, did Orders increase or decrease overall?",
+ "options": [
+  "Increased",
+  "Decreased"
+ ],
+ "answer_idx": 1,
+ "answer": "Decreased",
+ "gt_margin": 47,
+ "image": "tasks/t00268a/image.png",
+ "spec": "tasks/t00268a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 148.0,
+  "reasons": []
+ }
+}

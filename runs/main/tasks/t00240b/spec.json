@@ -1,0 +1,45 @@
+{
+ "chart": "bar",
+ "level": 2,
+ "axis": "region",
+ "title": "Users vs Costs by region",
+ "categories": [
+  "South",
+  "West",
+  "Central",
+  "Metro",
+  "Rural",
+  "Inland"
+ ],
+ "series": [
+  {
+   "name": "Users",
+   "color": "orange",
+   "values": [
+    71,
+    23,
+    89,
+    95,
+    65,
+    35
+   ]
+  },
+  {
+   "name": "Costs",
+   "color": "red",
+   "values": [
+    71,
+    17,
+    59,
+    47,
+    53,
+    65
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

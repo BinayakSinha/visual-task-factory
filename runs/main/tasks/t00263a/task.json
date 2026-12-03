@@ -1,0 +1,33 @@
+{
+ "id": "t00263a",
+ "pair_id": "t00263",
+ "seed": 643396775,
+ "chart": "line",
+ "level": 2,
+ "qtype": "argmax_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which year has the highest Signups?",
+ "options": [
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022"
+ ],
+ "answer_idx": 1,
+ "answer": "2017",
+ "gt_margin": 7,
+ "image": "tasks/t00263a/image.png",
+ "spec": "tasks/t00263a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 22.0,
+  "reasons": []
+ }
+}

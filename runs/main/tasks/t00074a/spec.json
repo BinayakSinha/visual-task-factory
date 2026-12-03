@@ -1,0 +1,29 @@
+{
+ "chart": "line",
+ "level": 1,
+ "axis": "month",
+ "title": "Signups by month",
+ "categories": [
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct"
+ ],
+ "series": [
+  {
+   "name": "Signups",
+   "color": "orange",
+   "values": [
+    29,
+    36,
+    35,
+    20
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

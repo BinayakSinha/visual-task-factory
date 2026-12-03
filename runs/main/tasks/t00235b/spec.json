@@ -1,0 +1,65 @@
+{
+ "chart": "line",
+ "level": 3,
+ "axis": "year",
+ "title": "Users vs Revenue vs Returns by year",
+ "categories": [
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023"
+ ],
+ "series": [
+  {
+   "name": "Users",
+   "color": "purple",
+   "values": [
+    41,
+    32,
+    5,
+    5,
+    5,
+    43,
+    5,
+    5
+   ]
+  },
+  {
+   "name": "Revenue",
+   "color": "cyan",
+   "values": [
+    43,
+    38,
+    30,
+    14,
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "name": "Returns",
+   "color": "red",
+   "values": [
+    52,
+    47,
+    36,
+    22,
+    30,
+    31,
+    39,
+    51
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": true,
+ "conflict": null
+}

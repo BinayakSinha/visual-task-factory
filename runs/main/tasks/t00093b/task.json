@@ -1,0 +1,28 @@
+{
+ "id": "t00093b",
+ "pair_id": "t00093",
+ "seed": 1679116188,
+ "chart": "line",
+ "level": 1,
+ "qtype": "trend",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Between 2019 and 2023, did Users increase or decrease overall?",
+ "options": [
+  "Increased",
+  "Decreased"
+ ],
+ "answer_idx": 1,
+ "answer": "Decreased",
+ "gt_margin": 12,
+ "image": "tasks/t00093b/image.png",
+ "spec": "tasks/t00093b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

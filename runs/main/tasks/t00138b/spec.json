@@ -1,0 +1,48 @@
+{
+ "chart": "bar",
+ "level": 3,
+ "axis": "month",
+ "title": "Costs vs Orders by month",
+ "categories": [
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug"
+ ],
+ "series": [
+  {
+   "name": "Costs",
+   "color": "orange",
+   "values": [
+    26,
+    83,
+    86,
+    80,
+    77,
+    32,
+    92
+   ]
+  },
+  {
+   "name": "Orders",
+   "color": "green",
+   "values": [
+    38,
+    32,
+    74,
+    65,
+    41,
+    23,
+    68
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

@@ -1,0 +1,34 @@
+{
+ "id": "t00122b",
+ "pair_id": "t00122",
+ "seed": 1368426741,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "argmax_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which product has the highest Users?",
+ "options": [
+  "Jade",
+  "Falcon",
+  "Ember",
+  "Delta",
+  "Cobalt",
+  "Alpha",
+  "Ion",
+  "Granite"
+ ],
+ "answer_idx": 7,
+ "answer": "Granite",
+ "gt_margin": 12,
+ "image": "tasks/t00122b/image.png",
+ "spec": "tasks/t00122b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 7,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

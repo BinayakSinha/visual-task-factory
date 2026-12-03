@@ -1,0 +1,31 @@
+{
+ "id": "t00075b",
+ "pair_id": "t00075",
+ "seed": 260573195,
+ "chart": "line",
+ "level": 2,
+ "qtype": "argmax_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which month has the highest Signups?",
+ "options": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May"
+ ],
+ "answer_idx": 1,
+ "answer": "Feb",
+ "gt_margin": 12,
+ "image": "tasks/t00075b/image.png",
+ "spec": "tasks/t00075b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

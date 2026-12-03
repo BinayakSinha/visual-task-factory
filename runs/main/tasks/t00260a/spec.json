@@ -1,0 +1,29 @@
+{
+ "chart": "line",
+ "level": 1,
+ "axis": "year",
+ "title": "Costs fell steadily from 2017 to 2020",
+ "categories": [
+  "2017",
+  "2018",
+  "2019",
+  "2020"
+ ],
+ "series": [
+  {
+   "name": "Costs",
+   "color": "blue",
+   "values": [
+    44,
+    65,
+    71,
+    72
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": "misleading_title"
+}

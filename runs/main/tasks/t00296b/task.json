@@ -1,0 +1,32 @@
+{
+ "id": "t00296b",
+ "pair_id": "t00296",
+ "seed": 1357122900,
+ "chart": "bar",
+ "level": 2,
+ "qtype": "count_greater",
+ "params": {
+  "s": 0,
+  "c": 1
+ },
+ "conflict": null,
+ "question": "In how many other products is Revenue higher than in Falcon?",
+ "options": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4"
+ ],
+ "answer_idx": 3,
+ "answer": "3",
+ "gt_margin": 6,
+ "image": "tasks/t00296b/image.png",
+ "spec": "tasks/t00296b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 3,
+  "margin_px": 19.0,
+  "reasons": []
+ }
+}

@@ -1,0 +1,45 @@
+{
+ "chart": "bar",
+ "level": 2,
+ "axis": "month",
+ "title": "Revenue vs Signups by month",
+ "categories": [
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct"
+ ],
+ "series": [
+  {
+   "name": "Revenue",
+   "color": "orange",
+   "values": [
+    89,
+    59,
+    5,
+    53,
+    77,
+    35
+   ]
+  },
+  {
+   "name": "Signups",
+   "color": "cyan",
+   "values": [
+    95,
+    65,
+    23,
+    11,
+    41,
+    77
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

@@ -1,0 +1,28 @@
+{
+ "id": "t00255a",
+ "pair_id": "t00255",
+ "seed": 1967786445,
+ "chart": "line",
+ "level": 1,
+ "qtype": "trend",
+ "params": {
+  "s": 0
+ },
+ "conflict": "misleading_title",
+ "question": "Between Mar and Jun, did Costs increase or decrease overall?",
+ "options": [
+  "Increased",
+  "Decreased"
+ ],
+ "answer_idx": 1,
+ "answer": "Decreased",
+ "gt_margin": 16,
+ "image": "tasks/t00255a/image.png",
+ "spec": "tasks/t00255a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 50.0,
+  "reasons": []
+ }
+}

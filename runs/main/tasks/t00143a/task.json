@@ -1,0 +1,28 @@
+{
+ "id": "t00143a",
+ "pair_id": "t00143",
+ "seed": 1001928,
+ "chart": "bar",
+ "level": 2,
+ "qtype": "top_series_at",
+ "params": {
+  "c": 6
+ },
+ "conflict": "color_name_mismatch",
+ "question": "In 2023, which series has the highest value?",
+ "options": [
+  "Orange",
+  "Red"
+ ],
+ "answer_idx": 1,
+ "answer": "Red",
+ "gt_margin": 48,
+ "image": "tasks/t00143a/image.png",
+ "spec": "tasks/t00143a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 151.0,
+  "reasons": []
+ }
+}

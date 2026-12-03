@@ -1,0 +1,28 @@
+{
+ "id": "t00138a",
+ "pair_id": "t00138",
+ "seed": 697086885,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "top_series_at",
+ "params": {
+  "c": 2
+ },
+ "conflict": null,
+ "question": "In Apr, which series has the highest value?",
+ "options": [
+  "Costs",
+  "Orders"
+ ],
+ "answer_idx": 1,
+ "answer": "Orders",
+ "gt_margin": 27,
+ "image": "tasks/t00138a/image.png",
+ "spec": "tasks/t00138a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 85.0,
+  "reasons": []
+ }
+}

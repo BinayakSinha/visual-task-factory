@@ -1,0 +1,73 @@
+{
+ "chart": "line",
+ "level": 3,
+ "axis": "month",
+ "title": "Revenue vs Users vs Signups by month",
+ "categories": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct"
+ ],
+ "series": [
+  {
+   "name": "Revenue",
+   "color": "orange",
+   "values": [
+    71,
+    71,
+    75,
+    95,
+    97,
+    100,
+    100,
+    100,
+    88,
+    100
+   ]
+  },
+  {
+   "name": "Users",
+   "color": "green",
+   "values": [
+    58,
+    42,
+    42,
+    42,
+    30,
+    5,
+    5,
+    5,
+    5,
+    5
+   ]
+  },
+  {
+   "name": "Signups",
+   "color": "purple",
+   "values": [
+    72,
+    46,
+    41,
+    37,
+    34,
+    27,
+    15,
+    5,
+    7,
+    5
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": true,
+ "conflict": null
+}

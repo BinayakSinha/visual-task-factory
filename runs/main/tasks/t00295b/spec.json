@@ -1,0 +1,31 @@
+{
+ "chart": "line",
+ "level": 1,
+ "axis": "month",
+ "title": "Signups by month",
+ "categories": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May"
+ ],
+ "series": [
+  {
+   "name": "Signups",
+   "color": "cyan",
+   "values": [
+    59,
+    72,
+    53,
+    60,
+    55
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

@@ -1,0 +1,37 @@
+{
+ "id": "t00298a",
+ "pair_id": "t00298",
+ "seed": 1033535609,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "count_greater",
+ "params": {
+  "s": 1,
+  "c": 9
+ },
+ "conflict": null,
+ "question": "In how many other months is Users higher than in Oct?",
+ "options": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9"
+ ],
+ "answer_idx": 9,
+ "answer": "9",
+ "gt_margin": 3,
+ "image": "tasks/t00298a/image.png",
+ "spec": "tasks/t00298a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 9,
+  "margin_px": 9.0,
+  "reasons": []
+ }
+}

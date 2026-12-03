@@ -1,0 +1,29 @@
+{
+ "id": "t00238a",
+ "pair_id": "t00238",
+ "seed": 61172929,
+ "chart": "bar",
+ "level": 1,
+ "qtype": "argmin_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which year has the lowest Costs?",
+ "options": [
+  "2019",
+  "2020",
+  "2021"
+ ],
+ "answer_idx": 1,
+ "answer": "2020",
+ "gt_margin": 36,
+ "image": "tasks/t00238a/image.png",
+ "spec": "tasks/t00238a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 114.0,
+  "reasons": []
+ }
+}

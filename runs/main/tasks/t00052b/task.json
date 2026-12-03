@@ -1,0 +1,31 @@
+{
+ "id": "t00052b",
+ "pair_id": "t00052",
+ "seed": 1475216845,
+ "chart": "line",
+ "level": 1,
+ "qtype": "argmax_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which month has the highest Returns?",
+ "options": [
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep"
+ ],
+ "answer_idx": 3,
+ "answer": "Aug",
+ "gt_margin": 11,
+ "image": "tasks/t00052b/image.png",
+ "spec": "tasks/t00052b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 3,
+  "margin_px": 35.0,
+  "reasons": []
+ }
+}

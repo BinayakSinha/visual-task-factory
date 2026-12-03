@@ -1,0 +1,57 @@
+{
+ "chart": "bar",
+ "level": 3,
+ "axis": "product",
+ "title": "Orders vs Revenue by product",
+ "categories": [
+  "Delta",
+  "Bravo",
+  "Jade",
+  "Granite",
+  "Alpha",
+  "Helix",
+  "Falcon",
+  "Cobalt",
+  "Ion",
+  "Ember"
+ ],
+ "series": [
+  {
+   "name": "Orders",
+   "color": "red",
+   "values": [
+    80,
+    38,
+    35,
+    68,
+    17,
+    23,
+    20,
+    14,
+    5,
+    77
+   ]
+  },
+  {
+   "name": "Revenue",
+   "color": "green",
+   "values": [
+    74,
+    56,
+    23,
+    53,
+    68,
+    77,
+    11,
+    17,
+    47,
+    86
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": true,
+ "conflict": null
+}

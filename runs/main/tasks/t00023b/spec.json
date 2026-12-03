@@ -1,0 +1,35 @@
+{
+ "chart": "line",
+ "level": 2,
+ "axis": "month",
+ "title": "Orders by month",
+ "categories": [
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug"
+ ],
+ "series": [
+  {
+   "name": "Orders",
+   "color": "blue",
+   "values": [
+    63,
+    55,
+    50,
+    51,
+    30,
+    6,
+    75
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

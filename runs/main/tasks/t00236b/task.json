@@ -1,0 +1,35 @@
+{
+ "id": "t00236b",
+ "pair_id": "t00236",
+ "seed": 562571390,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "rank2_cat",
+ "params": {
+  "s": 1
+ },
+ "conflict": null,
+ "question": "Which product has the second-highest Users?",
+ "options": [
+  "Falcon",
+  "Ion",
+  "Alpha",
+  "Delta",
+  "Jade",
+  "Helix",
+  "Ember",
+  "Granite",
+  "Cobalt"
+ ],
+ "answer_idx": 2,
+ "answer": "Alpha",
+ "gt_margin": 6,
+ "image": "tasks/t00236b/image.png",
+ "spec": "tasks/t00236b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 2,
+  "margin_px": 19.0,
+  "reasons": []
+ }
+}

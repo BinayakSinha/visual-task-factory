@@ -1,0 +1,33 @@
+{
+ "id": "t00216a",
+ "pair_id": "t00216",
+ "seed": 856070305,
+ "chart": "bar",
+ "level": 2,
+ "qtype": "count_greater",
+ "params": {
+  "s": 0,
+  "c": 0
+ },
+ "conflict": null,
+ "question": "In how many other products is Orders higher than in Falcon?",
+ "options": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5"
+ ],
+ "answer_idx": 1,
+ "answer": "1",
+ "gt_margin": 18,
+ "image": "tasks/t00216a/image.png",
+ "spec": "tasks/t00216a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 57.0,
+  "reasons": []
+ }
+}

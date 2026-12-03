@@ -1,0 +1,36 @@
+{
+ "id": "t00299b",
+ "pair_id": "t00299",
+ "seed": 1839700615,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "count_greater",
+ "params": {
+  "s": 0,
+  "c": 2
+ },
+ "conflict": null,
+ "question": "In how many other years is Revenue higher than in 2018?",
+ "options": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8"
+ ],
+ "answer_idx": 5,
+ "answer": "5",
+ "gt_margin": 3,
+ "image": "tasks/t00299b/image.png",
+ "spec": "tasks/t00299b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 5,
+  "margin_px": 10.0,
+  "reasons": []
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "id": "t00277a",
+ "pair_id": "t00277",
+ "seed": 419812753,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "rank2_cat",
+ "params": {
+  "s": 1
+ },
+ "conflict": null,
+ "question": "Which month has the second-highest Signups?",
+ "options": [
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct"
+ ],
+ "answer_idx": 0,
+ "answer": "Feb",
+ "gt_margin": 6,
+ "image": "tasks/t00277a/image.png",
+ "spec": "tasks/t00277a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 0,
+  "margin_px": 19.0,
+  "reasons": []
+ }
+}

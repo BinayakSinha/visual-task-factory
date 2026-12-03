@@ -1,0 +1,29 @@
+{
+ "id": "t00267a",
+ "pair_id": "t00267",
+ "seed": 516841821,
+ "chart": "bar",
+ "level": 1,
+ "qtype": "argmin_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which month has the lowest Costs?",
+ "options": [
+  "Jul",
+  "Aug",
+  "Sep"
+ ],
+ "answer_idx": 0,
+ "answer": "Jul",
+ "gt_margin": 12,
+ "image": "tasks/t00267a/image.png",
+ "spec": "tasks/t00267a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 0,
+  "margin_px": 37.0,
+  "reasons": []
+ }
+}

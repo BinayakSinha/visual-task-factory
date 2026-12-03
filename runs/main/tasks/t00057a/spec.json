@@ -1,0 +1,31 @@
+{
+ "chart": "bar",
+ "level": 2,
+ "axis": "month",
+ "title": "Revenue by month",
+ "categories": [
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun"
+ ],
+ "series": [
+  {
+   "name": "Revenue",
+   "color": "blue",
+   "values": [
+    83,
+    5,
+    23,
+    17,
+    89
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

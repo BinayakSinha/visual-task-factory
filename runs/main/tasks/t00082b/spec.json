@@ -1,0 +1,48 @@
+{
+ "chart": "line",
+ "level": 2,
+ "axis": "year",
+ "title": "Users vs Returns by year",
+ "categories": [
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023"
+ ],
+ "series": [
+  {
+   "name": "Users",
+   "color": "blue",
+   "values": [
+    37,
+    5,
+    5,
+    5,
+    5,
+    5,
+    17
+   ]
+  },
+  {
+   "name": "Returns",
+   "color": "cyan",
+   "values": [
+    47,
+    49,
+    28,
+    15,
+    5,
+    5,
+    7
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

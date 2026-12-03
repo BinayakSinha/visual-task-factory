@@ -1,0 +1,28 @@
+{
+ "id": "t00045a",
+ "pair_id": "t00045",
+ "seed": 1287489453,
+ "chart": "line",
+ "level": 1,
+ "qtype": "trend",
+ "params": {
+  "s": 0
+ },
+ "conflict": "misleading_title",
+ "question": "Between Jun and Sep, did Costs increase or decrease overall?",
+ "options": [
+  "Increased",
+  "Decreased"
+ ],
+ "answer_idx": 1,
+ "answer": "Decreased",
+ "gt_margin": 20,
+ "image": "tasks/t00045a/image.png",
+ "spec": "tasks/t00045a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 63.0,
+  "reasons": []
+ }
+}

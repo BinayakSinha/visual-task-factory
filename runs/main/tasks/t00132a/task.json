@@ -1,0 +1,34 @@
+{
+ "id": "t00132a",
+ "pair_id": "t00132",
+ "seed": 1719888006,
+ "chart": "line",
+ "level": 2,
+ "qtype": "argmax_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which year has the highest Revenue?",
+ "options": [
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020"
+ ],
+ "answer_idx": 1,
+ "answer": "2016",
+ "gt_margin": 1,
+ "image": "tasks/t00132a/image.png",
+ "spec": "tasks/t00132a/spec.json",
+ "verification": {
+  "status": "rejected",
+  "pixel_answer": 1,
+  "margin_px": 3.0,
+  "reasons": [
+   "visually_ambiguous"
+  ]
+ }
+}

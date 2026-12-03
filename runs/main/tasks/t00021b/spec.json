@@ -1,0 +1,31 @@
+{
+ "chart": "bar",
+ "level": 2,
+ "axis": "product",
+ "title": "Orders by product",
+ "categories": [
+  "Alpha",
+  "Granite",
+  "Delta",
+  "Ion",
+  "Cobalt"
+ ],
+ "series": [
+  {
+   "name": "Orders",
+   "color": "blue",
+   "values": [
+    65,
+    11,
+    5,
+    95,
+    53
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

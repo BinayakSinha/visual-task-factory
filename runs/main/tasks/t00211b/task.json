@@ -1,0 +1,30 @@
+{
+ "id": "t00211b",
+ "pair_id": "t00211",
+ "seed": 2059322681,
+ "chart": "line",
+ "level": 1,
+ "qtype": "compare_pair",
+ "params": {
+  "s": 0,
+  "a": 0,
+  "b": 2
+ },
+ "conflict": null,
+ "question": "Is Returns higher in 2019 than in 2021?",
+ "options": [
+  "Yes",
+  "No"
+ ],
+ "answer_idx": 1,
+ "answer": "No",
+ "gt_margin": 12,
+ "image": "tasks/t00211b/image.png",
+ "spec": "tasks/t00211b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

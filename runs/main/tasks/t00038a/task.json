@@ -1,0 +1,30 @@
+{
+ "id": "t00038a",
+ "pair_id": "t00038",
+ "seed": 884585951,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "compare_pair",
+ "params": {
+  "s": 0,
+  "a": 5,
+  "b": 2
+ },
+ "conflict": null,
+ "question": "Is Users higher in 2020 than in 2017?",
+ "options": [
+  "Yes",
+  "No"
+ ],
+ "answer_idx": 1,
+ "answer": "No",
+ "gt_margin": 42,
+ "image": "tasks/t00038a/image.png",
+ "spec": "tasks/t00038a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 132.0,
+  "reasons": []
+ }
+}

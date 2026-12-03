@@ -1,0 +1,31 @@
+{
+ "id": "t00276a",
+ "pair_id": "t00276",
+ "seed": 181242849,
+ "chart": "line",
+ "level": 1,
+ "qtype": "argmax_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which year has the highest Returns?",
+ "options": [
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024"
+ ],
+ "answer_idx": 4,
+ "answer": "2024",
+ "gt_margin": 6,
+ "image": "tasks/t00276a/image.png",
+ "spec": "tasks/t00276a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 4,
+  "margin_px": 19.0,
+  "reasons": []
+ }
+}

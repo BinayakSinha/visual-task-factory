@@ -1,0 +1,57 @@
+{
+ "chart": "bar",
+ "level": 3,
+ "axis": "month",
+ "title": "Orders vs Returns by month",
+ "categories": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct"
+ ],
+ "series": [
+  {
+   "name": "Orders",
+   "color": "purple",
+   "values": [
+    56,
+    59,
+    14,
+    26,
+    53,
+    8,
+    98,
+    65,
+    86,
+    62
+   ]
+  },
+  {
+   "name": "Returns",
+   "color": "green",
+   "values": [
+    35,
+    65,
+    32,
+    59,
+    14,
+    38,
+    92,
+    44,
+    80,
+    83
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": true,
+ "conflict": null
+}

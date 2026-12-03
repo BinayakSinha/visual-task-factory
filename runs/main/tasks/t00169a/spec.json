@@ -1,0 +1,73 @@
+{
+ "chart": "bar",
+ "level": 3,
+ "axis": "product",
+ "title": "Returns vs Revenue vs Users by product",
+ "categories": [
+  "Ember",
+  "Cobalt",
+  "Jade",
+  "Delta",
+  "Alpha",
+  "Falcon",
+  "Helix",
+  "Ion",
+  "Bravo",
+  "Granite"
+ ],
+ "series": [
+  {
+   "name": "Returns",
+   "color": "cyan",
+   "values": [
+    38,
+    89,
+    68,
+    98,
+    92,
+    23,
+    11,
+    62,
+    86,
+    53
+   ]
+  },
+  {
+   "name": "Revenue",
+   "color": "green",
+   "values": [
+    44,
+    86,
+    62,
+    32,
+    41,
+    92,
+    53,
+    95,
+    5,
+    65
+   ]
+  },
+  {
+   "name": "Users",
+   "color": "blue",
+   "values": [
+    35,
+    47,
+    95,
+    41,
+    68,
+    26,
+    59,
+    8,
+    44,
+    32
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": true,
+ "conflict": null
+}

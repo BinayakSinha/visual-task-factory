@@ -1,0 +1,28 @@
+{
+ "id": "t00193a",
+ "pair_id": "t00193",
+ "seed": 1200093499,
+ "chart": "line",
+ "level": 1,
+ "qtype": "trend",
+ "params": {
+  "s": 0
+ },
+ "conflict": "misleading_title",
+ "question": "Between 2016 and 2018, did Signups increase or decrease overall?",
+ "options": [
+  "Increased",
+  "Decreased"
+ ],
+ "answer_idx": 1,
+ "answer": "Decreased",
+ "gt_margin": 19,
+ "image": "tasks/t00193a/image.png",
+ "spec": "tasks/t00193a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 59.0,
+  "reasons": []
+ }
+}

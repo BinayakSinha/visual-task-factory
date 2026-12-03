@@ -1,0 +1,10 @@
+# local runs; runs/main is published as the reference results
+runs/*
+!runs/main/
+runs/main/cache/
+runs/main/logs/*.log
+.venv/
+__pycache__/
+*.pyc
+.env
+.claude/

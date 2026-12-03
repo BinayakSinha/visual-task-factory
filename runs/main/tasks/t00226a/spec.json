@@ -1,0 +1,45 @@
+{
+ "chart": "line",
+ "level": 2,
+ "axis": "month",
+ "title": "Signups vs Users by month",
+ "categories": [
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct"
+ ],
+ "series": [
+  {
+   "name": "Signups",
+   "color": "blue",
+   "values": [
+    38,
+    48,
+    57,
+    59,
+    57,
+    52
+   ]
+  },
+  {
+   "name": "Users",
+   "color": "orange",
+   "values": [
+    27,
+    40,
+    25,
+    32,
+    35,
+    26
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

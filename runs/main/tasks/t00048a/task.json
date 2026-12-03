@@ -1,0 +1,28 @@
+{
+ "id": "t00048a",
+ "pair_id": "t00048",
+ "seed": 1048386555,
+ "chart": "line",
+ "level": 1,
+ "qtype": "trend",
+ "params": {
+  "s": 0
+ },
+ "conflict": "misleading_title",
+ "question": "Between Feb and Apr, did Users increase or decrease overall?",
+ "options": [
+  "Increased",
+  "Decreased"
+ ],
+ "answer_idx": 0,
+ "answer": "Increased",
+ "gt_margin": 30,
+ "image": "tasks/t00048a/image.png",
+ "spec": "tasks/t00048a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 0,
+  "margin_px": 95.0,
+  "reasons": []
+ }
+}

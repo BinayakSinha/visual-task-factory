@@ -1,0 +1,48 @@
+{
+ "chart": "bar",
+ "level": 2,
+ "axis": "year",
+ "title": "Series comparison by year",
+ "categories": [
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023"
+ ],
+ "series": [
+  {
+   "name": "Orange",
+   "color": "red",
+   "values": [
+    11,
+    47,
+    5,
+    71,
+    17,
+    65,
+    41
+   ]
+  },
+  {
+   "name": "Red",
+   "color": "orange",
+   "values": [
+    29,
+    95,
+    23,
+    83,
+    17,
+    53,
+    29
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": "color_name_mismatch"
+}

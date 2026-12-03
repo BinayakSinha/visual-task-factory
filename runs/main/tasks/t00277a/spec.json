@@ -1,0 +1,69 @@
+{
+ "chart": "bar",
+ "level": 3,
+ "axis": "month",
+ "title": "Costs vs Signups vs Users by month",
+ "categories": [
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct"
+ ],
+ "series": [
+  {
+   "name": "Costs",
+   "color": "red",
+   "values": [
+    77,
+    95,
+    14,
+    29,
+    8,
+    89,
+    41,
+    80,
+    32
+   ]
+  },
+  {
+   "name": "Signups",
+   "color": "cyan",
+   "values": [
+    86,
+    17,
+    68,
+    92,
+    11,
+    53,
+    44,
+    77,
+    74
+   ]
+  },
+  {
+   "name": "Users",
+   "color": "orange",
+   "values": [
+    14,
+    44,
+    77,
+    62,
+    86,
+    68,
+    41,
+    53,
+    32
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": true,
+ "conflict": null
+}

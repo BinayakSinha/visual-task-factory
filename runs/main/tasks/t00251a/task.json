@@ -1,0 +1,28 @@
+{
+ "id": "t00251a",
+ "pair_id": "t00251",
+ "seed": 1799645190,
+ "chart": "bar",
+ "level": 2,
+ "qtype": "top_series_at",
+ "params": {
+  "c": 1
+ },
+ "conflict": "color_name_mismatch",
+ "question": "In North, which series has the highest value?",
+ "options": [
+  "Green",
+  "Cyan"
+ ],
+ "answer_idx": 1,
+ "answer": "Cyan",
+ "gt_margin": 78,
+ "image": "tasks/t00251a/image.png",
+ "spec": "tasks/t00251a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 245.0,
+  "reasons": []
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "chart": "bar",
+ "level": 2,
+ "axis": "region",
+ "title": "Returns vs Users by region",
+ "categories": [
+  "Central",
+  "East",
+  "West",
+  "Rural",
+  "Coastal",
+  "Harbor",
+  "Metro"
+ ],
+ "series": [
+  {
+   "name": "Returns",
+   "color": "blue",
+   "values": [
+    77,
+    47,
+    53,
+    35,
+    29,
+    89,
+    95
+   ]
+  },
+  {
+   "name": "Users",
+   "color": "orange",
+   "values": [
+    35,
+    59,
+    89,
+    23,
+    11,
+    71,
+    65
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

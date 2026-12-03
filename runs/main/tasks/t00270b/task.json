@@ -1,0 +1,28 @@
+{
+ "id": "t00270b",
+ "pair_id": "t00270",
+ "seed": 2072265937,
+ "chart": "line",
+ "level": 2,
+ "qtype": "top_series_at",
+ "params": {
+  "c": 2
+ },
+ "conflict": "color_name_mismatch",
+ "question": "In 2019, which series has the highest value?",
+ "options": [
+  "Purple",
+  "Orange"
+ ],
+ "answer_idx": 1,
+ "answer": "Orange",
+ "gt_margin": 12,
+ "image": "tasks/t00270b/image.png",
+ "spec": "tasks/t00270b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 37.0,
+  "reasons": []
+ }
+}

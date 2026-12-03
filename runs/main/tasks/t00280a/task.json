@@ -1,0 +1,31 @@
+{
+ "id": "t00280a",
+ "pair_id": "t00280",
+ "seed": 272167093,
+ "chart": "line",
+ "level": 3,
+ "qtype": "top_series_at",
+ "params": {
+  "c": 6
+ },
+ "conflict": null,
+ "question": "In Jul, which series has the highest value?",
+ "options": [
+  "Costs",
+  "Users",
+  "Returns"
+ ],
+ "answer_idx": 0,
+ "answer": "Costs",
+ "gt_margin": 0,
+ "image": "tasks/t00280a/image.png",
+ "spec": "tasks/t00280a/spec.json",
+ "verification": {
+  "status": "rejected",
+  "pixel_answer": null,
+  "margin_px": null,
+  "reasons": [
+   "tie_in_data"
+  ]
+ }
+}

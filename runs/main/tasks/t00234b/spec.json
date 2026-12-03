@@ -1,0 +1,42 @@
+{
+ "chart": "bar",
+ "level": 2,
+ "axis": "month",
+ "title": "Users vs Returns by month",
+ "categories": [
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun"
+ ],
+ "series": [
+  {
+   "name": "Users",
+   "color": "purple",
+   "values": [
+    17,
+    77,
+    71,
+    65,
+    47
+   ]
+  },
+  {
+   "name": "Returns",
+   "color": "blue",
+   "values": [
+    35,
+    47,
+    59,
+    65,
+    5
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

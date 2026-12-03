@@ -1,0 +1,30 @@
+{
+ "id": "t00237b",
+ "pair_id": "t00237",
+ "seed": 91898034,
+ "chart": "bar",
+ "level": 1,
+ "qtype": "argmax_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which year has the highest Users?",
+ "options": [
+  "2021",
+  "2022",
+  "2023",
+  "2024"
+ ],
+ "answer_idx": 3,
+ "answer": "2024",
+ "gt_margin": 12,
+ "image": "tasks/t00237b/image.png",
+ "spec": "tasks/t00237b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 3,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

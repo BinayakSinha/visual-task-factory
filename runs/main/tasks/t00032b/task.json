@@ -1,0 +1,28 @@
+{
+ "id": "t00032b",
+ "pair_id": "t00032",
+ "seed": 442620898,
+ "chart": "bar",
+ "level": 2,
+ "qtype": "top_series_at",
+ "params": {
+  "c": 4
+ },
+ "conflict": null,
+ "question": "In Inland, which series has the highest value?",
+ "options": [
+  "Signups",
+  "Costs"
+ ],
+ "answer_idx": 0,
+ "answer": "Signups",
+ "gt_margin": 12,
+ "image": "tasks/t00032b/image.png",
+ "spec": "tasks/t00032b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 0,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

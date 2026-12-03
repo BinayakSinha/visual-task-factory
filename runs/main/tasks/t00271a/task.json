@@ -1,0 +1,32 @@
+{
+ "id": "t00271a",
+ "pair_id": "t00271",
+ "seed": 455736473,
+ "chart": "bar",
+ "level": 2,
+ "qtype": "argmax_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which product has the highest Signups?",
+ "options": [
+  "Helix",
+  "Jade",
+  "Granite",
+  "Ember",
+  "Ion",
+  "Cobalt"
+ ],
+ "answer_idx": 1,
+ "answer": "Jade",
+ "gt_margin": 24,
+ "image": "tasks/t00271a/image.png",
+ "spec": "tasks/t00271a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 76.0,
+  "reasons": []
+ }
+}

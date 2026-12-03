@@ -1,0 +1,28 @@
+{
+ "id": "t00210a",
+ "pair_id": "t00210",
+ "seed": 8196148,
+ "chart": "bar",
+ "level": 2,
+ "qtype": "top_series_at",
+ "params": {
+  "c": 0
+ },
+ "conflict": "color_name_mismatch",
+ "question": "In Central, which series has the highest value?",
+ "options": [
+  "Cyan",
+  "Green"
+ ],
+ "answer_idx": 1,
+ "answer": "Green",
+ "gt_margin": 72,
+ "image": "tasks/t00210a/image.png",
+ "spec": "tasks/t00210a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 226.0,
+  "reasons": []
+ }
+}

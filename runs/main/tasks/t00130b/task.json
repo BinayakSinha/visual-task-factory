@@ -1,0 +1,31 @@
+{
+ "id": "t00130b",
+ "pair_id": "t00130",
+ "seed": 444688428,
+ "chart": "line",
+ "level": 1,
+ "qtype": "argmax_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which month has the highest Orders?",
+ "options": [
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep"
+ ],
+ "answer_idx": 4,
+ "answer": "Sep",
+ "gt_margin": 12,
+ "image": "tasks/t00130b/image.png",
+ "spec": "tasks/t00130b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 4,
+  "margin_px": 37.0,
+  "reasons": []
+ }
+}

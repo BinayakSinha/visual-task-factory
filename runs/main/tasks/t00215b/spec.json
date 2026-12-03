@@ -1,0 +1,73 @@
+{
+ "chart": "line",
+ "level": 3,
+ "axis": "month",
+ "title": "Returns vs Orders vs Costs by month",
+ "categories": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct"
+ ],
+ "series": [
+  {
+   "name": "Returns",
+   "color": "blue",
+   "values": [
+    51,
+    41,
+    44,
+    66,
+    72,
+    77,
+    82,
+    74,
+    75,
+    73
+   ]
+  },
+  {
+   "name": "Orders",
+   "color": "purple",
+   "values": [
+    28,
+    26,
+    31,
+    46,
+    73,
+    69,
+    82,
+    91,
+    96,
+    100
+   ]
+  },
+  {
+   "name": "Costs",
+   "color": "green",
+   "values": [
+    38,
+    54,
+    50,
+    91,
+    73,
+    83,
+    78,
+    90,
+    88,
+    79
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": true,
+ "conflict": null
+}

@@ -1,0 +1,31 @@
+{
+ "id": "t00031",
+ "pair_id": null,
+ "seed": 776213899,
+ "chart": "line",
+ "level": 3,
+ "qtype": "always_above",
+ "params": {
+  "a": 0,
+  "b": 2
+ },
+ "conflict": null,
+ "question": "Is Users above Signups in every year?",
+ "options": [
+  "Yes",
+  "No"
+ ],
+ "answer_idx": 1,
+ "answer": "No",
+ "gt_margin": 46,
+ "image": "tasks/t00031/image.png",
+ "spec": "tasks/t00031/spec.json",
+ "verification": {
+  "status": "rejected",
+  "pixel_answer": null,
+  "margin_px": null,
+  "reasons": [
+   "occluded:s0@1"
+  ]
+ }
+}

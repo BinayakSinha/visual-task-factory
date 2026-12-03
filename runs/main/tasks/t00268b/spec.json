@@ -1,0 +1,54 @@
+{
+ "chart": "line",
+ "level": 3,
+ "axis": "year",
+ "title": "Orders vs Returns by year",
+ "categories": [
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024"
+ ],
+ "series": [
+  {
+   "name": "Orders",
+   "color": "cyan",
+   "values": [
+    52,
+    35,
+    31,
+    28,
+    6,
+    20,
+    10,
+    5,
+    64
+   ]
+  },
+  {
+   "name": "Returns",
+   "color": "red",
+   "values": [
+    63,
+    67,
+    77,
+    71,
+    49,
+    55,
+    63,
+    73,
+    73
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": true,
+ "conflict": null
+}

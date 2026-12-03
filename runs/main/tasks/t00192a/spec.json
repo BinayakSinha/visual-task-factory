@@ -1,0 +1,31 @@
+{
+ "chart": "line",
+ "level": 1,
+ "axis": "year",
+ "title": "Revenue by year",
+ "categories": [
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021"
+ ],
+ "series": [
+  {
+   "name": "Revenue",
+   "color": "orange",
+   "values": [
+    31,
+    41,
+    33,
+    17,
+    8
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

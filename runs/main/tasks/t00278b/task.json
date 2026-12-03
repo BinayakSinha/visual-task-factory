@@ -1,0 +1,29 @@
+{
+ "id": "t00278b",
+ "pair_id": "t00278",
+ "seed": 1942080812,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "top_series_at",
+ "params": {
+  "c": 3
+ },
+ "conflict": null,
+ "question": "In Falcon, which series has the highest value?",
+ "options": [
+  "Orders",
+  "Signups",
+  "Users"
+ ],
+ "answer_idx": 2,
+ "answer": "Users",
+ "gt_margin": 12,
+ "image": "tasks/t00278b/image.png",
+ "spec": "tasks/t00278b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 2,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

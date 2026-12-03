@@ -1,0 +1,30 @@
+{
+ "id": "t00003b",
+ "pair_id": "t00003",
+ "seed": 207388624,
+ "chart": "bar",
+ "level": 1,
+ "qtype": "compare_pair",
+ "params": {
+  "s": 0,
+  "a": 1,
+  "b": 2
+ },
+ "conflict": null,
+ "question": "Is Revenue higher in Inland than in West?",
+ "options": [
+  "Yes",
+  "No"
+ ],
+ "answer_idx": 1,
+ "answer": "No",
+ "gt_margin": 12,
+ "image": "tasks/t00003b/image.png",
+ "spec": "tasks/t00003b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 37.0,
+  "reasons": []
+ }
+}

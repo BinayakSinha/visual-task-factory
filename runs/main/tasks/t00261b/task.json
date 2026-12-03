@@ -1,0 +1,28 @@
+{
+ "id": "t00261b",
+ "pair_id": "t00261",
+ "seed": 786442397,
+ "chart": "line",
+ "level": 3,
+ "qtype": "trend",
+ "params": {
+  "s": 1
+ },
+ "conflict": null,
+ "question": "Between 2015 and 2023, did Revenue increase or decrease overall?",
+ "options": [
+  "Increased",
+  "Decreased"
+ ],
+ "answer_idx": 1,
+ "answer": "Decreased",
+ "gt_margin": 12,
+ "image": "tasks/t00261b/image.png",
+ "spec": "tasks/t00261b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "chart": "line",
+ "level": 2,
+ "axis": "year",
+ "title": "Revenue vs Users by year",
+ "categories": [
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021"
+ ],
+ "series": [
+  {
+   "name": "Revenue",
+   "color": "red",
+   "values": [
+    65,
+    55,
+    55,
+    62,
+    41,
+    64,
+    88
+   ]
+  },
+  {
+   "name": "Users",
+   "color": "green",
+   "values": [
+    30,
+    26,
+    48,
+    53,
+    53,
+    15,
+    5
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

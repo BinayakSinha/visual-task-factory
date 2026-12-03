@@ -1,0 +1,33 @@
+{
+ "chart": "bar",
+ "level": 2,
+ "axis": "product",
+ "title": "Revenue by product",
+ "categories": [
+  "Alpha",
+  "Jade",
+  "Bravo",
+  "Granite",
+  "Cobalt",
+  "Helix"
+ ],
+ "series": [
+  {
+   "name": "Revenue",
+   "color": "green",
+   "values": [
+    89,
+    23,
+    35,
+    47,
+    17,
+    11
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

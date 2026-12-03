@@ -1,0 +1,32 @@
+{
+ "id": "t00095a",
+ "pair_id": "t00095",
+ "seed": 346094055,
+ "chart": "line",
+ "level": 1,
+ "qtype": "compare_pair",
+ "params": {
+  "s": 0,
+  "a": 1,
+  "b": 0
+ },
+ "conflict": null,
+ "question": "Is Costs higher in Sep than in Aug?",
+ "options": [
+  "Yes",
+  "No"
+ ],
+ "answer_idx": 1,
+ "answer": "No",
+ "gt_margin": 0,
+ "image": "tasks/t00095a/image.png",
+ "spec": "tasks/t00095a/spec.json",
+ "verification": {
+  "status": "rejected",
+  "pixel_answer": null,
+  "margin_px": null,
+  "reasons": [
+   "tie_in_data"
+  ]
+ }
+}

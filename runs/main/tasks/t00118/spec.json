@@ -1,0 +1,27 @@
+{
+ "chart": "bar",
+ "level": 1,
+ "axis": "month",
+ "title": "Costs by month",
+ "categories": [
+  "Feb",
+  "Mar",
+  "Apr"
+ ],
+ "series": [
+  {
+   "name": "Costs",
+   "color": "blue",
+   "values": [
+    5,
+    53,
+    65
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": true,
+ "rotate_labels": false,
+ "conflict": null
+}

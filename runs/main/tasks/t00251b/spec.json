@@ -1,0 +1,42 @@
+{
+ "chart": "bar",
+ "level": 2,
+ "axis": "region",
+ "title": "Series comparison by region",
+ "categories": [
+  "Metro",
+  "North",
+  "Rural",
+  "Coastal",
+  "Harbor"
+ ],
+ "series": [
+  {
+   "name": "Green",
+   "color": "cyan",
+   "values": [
+    65,
+    17,
+    29,
+    41,
+    77
+   ]
+  },
+  {
+   "name": "Cyan",
+   "color": "green",
+   "values": [
+    59,
+    5,
+    83,
+    53,
+    65
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": "color_name_mismatch"
+}

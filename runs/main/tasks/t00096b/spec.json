@@ -1,0 +1,61 @@
+{
+ "chart": "bar",
+ "level": 3,
+ "axis": "year",
+ "title": "Users vs Costs vs Orders by year",
+ "categories": [
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024"
+ ],
+ "series": [
+  {
+   "name": "Users",
+   "color": "purple",
+   "values": [
+    80,
+    44,
+    62,
+    5,
+    95,
+    20,
+    71
+   ]
+  },
+  {
+   "name": "Costs",
+   "color": "blue",
+   "values": [
+    32,
+    86,
+    59,
+    8,
+    65,
+    71,
+    74
+   ]
+  },
+  {
+   "name": "Orders",
+   "color": "orange",
+   "values": [
+    17,
+    5,
+    44,
+    65,
+    86,
+    20,
+    41
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

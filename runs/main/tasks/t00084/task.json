@@ -1,0 +1,29 @@
+{
+ "id": "t00084",
+ "pair_id": null,
+ "seed": 721762278,
+ "chart": "line",
+ "level": 2,
+ "qtype": "always_above",
+ "params": {
+  "a": 1,
+  "b": 0
+ },
+ "conflict": null,
+ "question": "Is Revenue above Users in every month?",
+ "options": [
+  "Yes",
+  "No"
+ ],
+ "answer_idx": 1,
+ "answer": "No",
+ "gt_margin": 28,
+ "image": "tasks/t00084/image.png",
+ "spec": "tasks/t00084/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 88.0,
+  "reasons": []
+ }
+}

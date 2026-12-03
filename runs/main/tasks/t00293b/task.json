@@ -1,0 +1,29 @@
+{
+ "id": "t00293b",
+ "pair_id": "t00293",
+ "seed": 522362320,
+ "chart": "line",
+ "level": 2,
+ "qtype": "always_above",
+ "params": {
+  "a": 1,
+  "b": 0
+ },
+ "conflict": null,
+ "question": "Is Revenue above Costs in every year?",
+ "options": [
+  "Yes",
+  "No"
+ ],
+ "answer_idx": 1,
+ "answer": "No",
+ "gt_margin": 12,
+ "image": "tasks/t00293b/image.png",
+ "spec": "tasks/t00293b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

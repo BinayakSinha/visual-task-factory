@@ -1,0 +1,45 @@
+{
+ "chart": "bar",
+ "level": 2,
+ "axis": "product",
+ "title": "Signups vs Costs by product",
+ "categories": [
+  "Helix",
+  "Jade",
+  "Granite",
+  "Ember",
+  "Ion",
+  "Cobalt"
+ ],
+ "series": [
+  {
+   "name": "Signups",
+   "color": "cyan",
+   "values": [
+    29,
+    83,
+    95,
+    59,
+    35,
+    41
+   ]
+  },
+  {
+   "name": "Costs",
+   "color": "blue",
+   "values": [
+    53,
+    59,
+    29,
+    83,
+    47,
+    95
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

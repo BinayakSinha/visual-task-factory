@@ -1,0 +1,30 @@
+{
+ "id": "t00259b",
+ "pair_id": "t00259",
+ "seed": 80336781,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "compare_pair",
+ "params": {
+  "s": 1,
+  "a": 1,
+  "b": 2
+ },
+ "conflict": null,
+ "question": "Is Returns higher in May than in Jun?",
+ "options": [
+  "Yes",
+  "No"
+ ],
+ "answer_idx": 1,
+ "answer": "No",
+ "gt_margin": 12,
+ "image": "tasks/t00259b/image.png",
+ "spec": "tasks/t00259b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

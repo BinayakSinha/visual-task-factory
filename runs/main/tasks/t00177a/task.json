@@ -1,0 +1,29 @@
+{
+ "id": "t00177a",
+ "pair_id": "t00177",
+ "seed": 1121481224,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "top_series_at",
+ "params": {
+  "c": 1
+ },
+ "conflict": "color_name_mismatch",
+ "question": "In 2016, which series has the highest value?",
+ "options": [
+  "Red",
+  "Cyan",
+  "Blue"
+ ],
+ "answer_idx": 0,
+ "answer": "Red",
+ "gt_margin": 12,
+ "image": "tasks/t00177a/image.png",
+ "spec": "tasks/t00177a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 0,
+  "margin_px": 37.0,
+  "reasons": []
+ }
+}

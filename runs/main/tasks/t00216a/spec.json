@@ -1,0 +1,33 @@
+{
+ "chart": "bar",
+ "level": 2,
+ "axis": "product",
+ "title": "Orders by product",
+ "categories": [
+  "Falcon",
+  "Helix",
+  "Bravo",
+  "Alpha",
+  "Jade",
+  "Cobalt"
+ ],
+ "series": [
+  {
+   "name": "Orders",
+   "color": "green",
+   "values": [
+    65,
+    35,
+    29,
+    5,
+    83,
+    17
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

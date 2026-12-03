@@ -1,0 +1,51 @@
+{
+ "chart": "line",
+ "level": 3,
+ "axis": "month",
+ "title": "Orders rose steadily from Feb to Sep",
+ "categories": [
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep"
+ ],
+ "series": [
+  {
+   "name": "Users",
+   "color": "green",
+   "values": [
+    48,
+    23,
+    20,
+    32,
+    15,
+    10,
+    9,
+    5
+   ]
+  },
+  {
+   "name": "Orders",
+   "color": "red",
+   "values": [
+    42,
+    42,
+    49,
+    64,
+    96,
+    98,
+    100,
+    30
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": true,
+ "conflict": "misleading_title"
+}

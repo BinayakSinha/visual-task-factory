@@ -1,0 +1,28 @@
+{
+ "id": "t00065b",
+ "pair_id": "t00065",
+ "seed": 1347535308,
+ "chart": "line",
+ "level": 2,
+ "qtype": "trend",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Between Feb and Aug, did Users increase or decrease overall?",
+ "options": [
+  "Increased",
+  "Decreased"
+ ],
+ "answer_idx": 1,
+ "answer": "Decreased",
+ "gt_margin": 12,
+ "image": "tasks/t00065b/image.png",
+ "spec": "tasks/t00065b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

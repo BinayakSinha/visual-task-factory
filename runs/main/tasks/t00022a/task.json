@@ -1,0 +1,29 @@
+{
+ "id": "t00022a",
+ "pair_id": "t00022",
+ "seed": 212984476,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "top_series_at",
+ "params": {
+  "c": 0
+ },
+ "conflict": null,
+ "question": "In 2015, which series has the highest value?",
+ "options": [
+  "Users",
+  "Signups",
+  "Revenue"
+ ],
+ "answer_idx": 2,
+ "answer": "Revenue",
+ "gt_margin": 30,
+ "image": "tasks/t00022a/image.png",
+ "spec": "tasks/t00022a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 2,
+  "margin_px": 95.0,
+  "reasons": []
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "id": "t00181b",
+ "pair_id": "t00181",
+ "seed": 956887591,
+ "chart": "bar",
+ "level": 2,
+ "qtype": "rank2_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which product has the second-highest Revenue?",
+ "options": [
+  "Alpha",
+  "Jade",
+  "Bravo",
+  "Granite",
+  "Cobalt",
+  "Helix"
+ ],
+ "answer_idx": 3,
+ "answer": "Granite",
+ "gt_margin": 12,
+ "image": "tasks/t00181b/image.png",
+ "spec": "tasks/t00181b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 3,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

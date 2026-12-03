@@ -1,0 +1,29 @@
+{
+ "chart": "bar",
+ "level": 1,
+ "axis": "year",
+ "title": "Users by year",
+ "categories": [
+  "2019",
+  "2020",
+  "2021",
+  "2022"
+ ],
+ "series": [
+  {
+   "name": "Users",
+   "color": "purple",
+   "values": [
+    77,
+    29,
+    53,
+    89
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": true,
+ "rotate_labels": false,
+ "conflict": null
+}

@@ -1,0 +1,45 @@
+{
+ "chart": "line",
+ "level": 2,
+ "axis": "year",
+ "title": "Costs vs Users by year",
+ "categories": [
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022"
+ ],
+ "series": [
+  {
+   "name": "Costs",
+   "color": "orange",
+   "values": [
+    40,
+    24,
+    17,
+    22,
+    26,
+    7
+   ]
+  },
+  {
+   "name": "Users",
+   "color": "purple",
+   "values": [
+    44,
+    50,
+    51,
+    63,
+    39,
+    100
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

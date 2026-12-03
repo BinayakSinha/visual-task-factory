@@ -1,0 +1,27 @@
+{
+ "chart": "line",
+ "level": 1,
+ "axis": "year",
+ "title": "Users by year",
+ "categories": [
+  "2015",
+  "2016",
+  "2017"
+ ],
+ "series": [
+  {
+   "name": "Users",
+   "color": "cyan",
+   "values": [
+    30,
+    20,
+    29
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

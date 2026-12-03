@@ -1,0 +1,42 @@
+{
+ "chart": "bar",
+ "level": 2,
+ "axis": "product",
+ "title": "Revenue vs Returns by product",
+ "categories": [
+  "Jade",
+  "Granite",
+  "Cobalt",
+  "Ion",
+  "Bravo"
+ ],
+ "series": [
+  {
+   "name": "Revenue",
+   "color": "cyan",
+   "values": [
+    77,
+    35,
+    83,
+    89,
+    17
+   ]
+  },
+  {
+   "name": "Returns",
+   "color": "red",
+   "values": [
+    71,
+    41,
+    53,
+    23,
+    83
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

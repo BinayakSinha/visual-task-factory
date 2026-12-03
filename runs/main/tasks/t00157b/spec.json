@@ -1,0 +1,61 @@
+{
+ "chart": "bar",
+ "level": 3,
+ "axis": "year",
+ "title": "Revenue vs Costs vs Users by year",
+ "categories": [
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022"
+ ],
+ "series": [
+  {
+   "name": "Revenue",
+   "color": "cyan",
+   "values": [
+    44,
+    77,
+    83,
+    17,
+    35,
+    38,
+    47
+   ]
+  },
+  {
+   "name": "Costs",
+   "color": "orange",
+   "values": [
+    38,
+    11,
+    98,
+    47,
+    26,
+    50,
+    74
+   ]
+  },
+  {
+   "name": "Users",
+   "color": "red",
+   "values": [
+    77,
+    26,
+    41,
+    20,
+    17,
+    8,
+    92
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

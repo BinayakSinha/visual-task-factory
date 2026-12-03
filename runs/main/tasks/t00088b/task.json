@@ -1,0 +1,31 @@
+{
+ "id": "t00088b",
+ "pair_id": "t00088",
+ "seed": 937195259,
+ "chart": "bar",
+ "level": 1,
+ "qtype": "argmax_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which product has the highest Revenue?",
+ "options": [
+  "Bravo",
+  "Jade",
+  "Ember",
+  "Granite",
+  "Helix"
+ ],
+ "answer_idx": 4,
+ "answer": "Helix",
+ "gt_margin": 12,
+ "image": "tasks/t00088b/image.png",
+ "spec": "tasks/t00088b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 4,
+  "margin_px": 37.0,
+  "reasons": []
+ }
+}

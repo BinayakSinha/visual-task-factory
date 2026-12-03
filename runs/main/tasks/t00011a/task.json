@@ -1,0 +1,31 @@
+{
+ "id": "t00011a",
+ "pair_id": "t00011",
+ "seed": 1862494042,
+ "chart": "bar",
+ "level": 1,
+ "qtype": "argmax_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which month has the highest Returns?",
+ "options": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May"
+ ],
+ "answer_idx": 0,
+ "answer": "Jan",
+ "gt_margin": 24,
+ "image": "tasks/t00011a/image.png",
+ "spec": "tasks/t00011a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 0,
+  "margin_px": 76.0,
+  "reasons": []
+ }
+}

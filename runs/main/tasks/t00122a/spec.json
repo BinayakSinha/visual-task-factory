@@ -1,0 +1,65 @@
+{
+ "chart": "bar",
+ "level": 3,
+ "axis": "product",
+ "title": "Users vs Orders vs Costs by product",
+ "categories": [
+  "Jade",
+  "Falcon",
+  "Ember",
+  "Delta",
+  "Cobalt",
+  "Alpha",
+  "Ion",
+  "Granite"
+ ],
+ "series": [
+  {
+   "name": "Users",
+   "color": "cyan",
+   "values": [
+    5,
+    47,
+    92,
+    23,
+    53,
+    41,
+    59,
+    89
+   ]
+  },
+  {
+   "name": "Orders",
+   "color": "green",
+   "values": [
+    59,
+    74,
+    17,
+    47,
+    14,
+    71,
+    56,
+    95
+   ]
+  },
+  {
+   "name": "Costs",
+   "color": "purple",
+   "values": [
+    65,
+    47,
+    14,
+    56,
+    68,
+    41,
+    20,
+    29
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": true,
+ "conflict": null
+}

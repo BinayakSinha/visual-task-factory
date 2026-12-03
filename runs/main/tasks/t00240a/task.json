@@ -1,0 +1,28 @@
+{
+ "id": "t00240a",
+ "pair_id": "t00240",
+ "seed": 598077320,
+ "chart": "bar",
+ "level": 2,
+ "qtype": "top_series_at",
+ "params": {
+  "c": 4
+ },
+ "conflict": null,
+ "question": "In Rural, which series has the highest value?",
+ "options": [
+  "Users",
+  "Costs"
+ ],
+ "answer_idx": 1,
+ "answer": "Costs",
+ "gt_margin": 6,
+ "image": "tasks/t00240a/image.png",
+ "spec": "tasks/t00240a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 19.0,
+  "reasons": []
+ }
+}

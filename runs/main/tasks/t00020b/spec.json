@@ -1,0 +1,45 @@
+{
+ "chart": "line",
+ "level": 2,
+ "axis": "month",
+ "title": "Orders vs Users by month",
+ "categories": [
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct"
+ ],
+ "series": [
+  {
+   "name": "Orders",
+   "color": "green",
+   "values": [
+    47,
+    34,
+    21,
+    18,
+    26,
+    34
+   ]
+  },
+  {
+   "name": "Users",
+   "color": "purple",
+   "values": [
+    60,
+    76,
+    48,
+    57,
+    60,
+    72
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

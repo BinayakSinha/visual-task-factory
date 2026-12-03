@@ -1,0 +1,29 @@
+{
+ "chart": "line",
+ "level": 1,
+ "axis": "year",
+ "title": "Returns by year",
+ "categories": [
+  "2017",
+  "2018",
+  "2019",
+  "2020"
+ ],
+ "series": [
+  {
+   "name": "Returns",
+   "color": "orange",
+   "values": [
+    37,
+    22,
+    31,
+    25
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

@@ -1,0 +1,36 @@
+{
+ "id": "t00111b",
+ "pair_id": "t00111",
+ "seed": 996247158,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "argmin_cat",
+ "params": {
+  "s": 1
+ },
+ "conflict": null,
+ "question": "Which month has the lowest Users?",
+ "options": [
+  "Jan",
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct"
+ ],
+ "answer_idx": 0,
+ "answer": "Jan",
+ "gt_margin": 12,
+ "image": "tasks/t00111b/image.png",
+ "spec": "tasks/t00111b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 0,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

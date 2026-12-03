@@ -1,0 +1,28 @@
+{
+ "id": "t00209a",
+ "pair_id": "t00209",
+ "seed": 2072980149,
+ "chart": "line",
+ "level": 3,
+ "qtype": "top_series_at",
+ "params": {
+  "c": 0
+ },
+ "conflict": null,
+ "question": "In 2016, which series has the highest value?",
+ "options": [
+  "Revenue",
+  "Orders"
+ ],
+ "answer_idx": 0,
+ "answer": "Revenue",
+ "gt_margin": 3,
+ "image": "tasks/t00209a/image.png",
+ "spec": "tasks/t00209a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 0,
+  "margin_px": 10.5,
+  "reasons": []
+ }
+}

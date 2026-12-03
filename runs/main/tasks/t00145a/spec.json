@@ -1,0 +1,45 @@
+{
+ "chart": "line",
+ "level": 2,
+ "axis": "month",
+ "title": "Signups vs Orders by month",
+ "categories": [
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul"
+ ],
+ "series": [
+  {
+   "name": "Signups",
+   "color": "purple",
+   "values": [
+    34,
+    26,
+    31,
+    37,
+    37,
+    34
+   ]
+  },
+  {
+   "name": "Orders",
+   "color": "blue",
+   "values": [
+    28,
+    27,
+    43,
+    44,
+    52,
+    47
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

@@ -1,0 +1,32 @@
+{
+ "id": "t00049b",
+ "pair_id": "t00049",
+ "seed": 351564607,
+ "chart": "bar",
+ "level": 2,
+ "qtype": "rank2_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which year has the second-highest Signups?",
+ "options": [
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021"
+ ],
+ "answer_idx": 3,
+ "answer": "2019",
+ "gt_margin": 6,
+ "image": "tasks/t00049b/image.png",
+ "spec": "tasks/t00049b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 3,
+  "margin_px": 19.0,
+  "reasons": []
+ }
+}

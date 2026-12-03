@@ -1,0 +1,65 @@
+{
+ "chart": "bar",
+ "level": 3,
+ "axis": "month",
+ "title": "Series comparison by month",
+ "categories": [
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep"
+ ],
+ "series": [
+  {
+   "name": "Green",
+   "color": "blue",
+   "values": [
+    17,
+    65,
+    44,
+    68,
+    56,
+    83,
+    26,
+    74
+   ]
+  },
+  {
+   "name": "Purple",
+   "color": "green",
+   "values": [
+    56,
+    68,
+    20,
+    47,
+    11,
+    98,
+    32,
+    14
+   ]
+  },
+  {
+   "name": "Blue",
+   "color": "purple",
+   "values": [
+    56,
+    56,
+    98,
+    71,
+    62,
+    77,
+    74,
+    11
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": true,
+ "conflict": "color_name_mismatch"
+}

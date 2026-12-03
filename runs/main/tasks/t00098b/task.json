@@ -1,0 +1,28 @@
+{
+ "id": "t00098b",
+ "pair_id": "t00098",
+ "seed": 1725048950,
+ "chart": "bar",
+ "level": 2,
+ "qtype": "top_series_at",
+ "params": {
+  "c": 1
+ },
+ "conflict": "color_name_mismatch",
+ "question": "In May, which series has the highest value?",
+ "options": [
+  "Purple",
+  "Cyan"
+ ],
+ "answer_idx": 1,
+ "answer": "Cyan",
+ "gt_margin": 12,
+ "image": "tasks/t00098b/image.png",
+ "spec": "tasks/t00098b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

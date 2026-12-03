@@ -1,0 +1,30 @@
+{
+ "id": "t00247b",
+ "pair_id": "t00247",
+ "seed": 1258282193,
+ "chart": "bar",
+ "level": 1,
+ "qtype": "compare_pair",
+ "params": {
+  "s": 0,
+  "a": 1,
+  "b": 0
+ },
+ "conflict": null,
+ "question": "Is Users higher in Alpha than in Bravo?",
+ "options": [
+  "Yes",
+  "No"
+ ],
+ "answer_idx": 1,
+ "answer": "No",
+ "gt_margin": 12,
+ "image": "tasks/t00247b/image.png",
+ "spec": "tasks/t00247b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

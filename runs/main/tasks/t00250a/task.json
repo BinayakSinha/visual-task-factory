@@ -1,0 +1,33 @@
+{
+ "id": "t00250a",
+ "pair_id": "t00250",
+ "seed": 1113963313,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "rank2_cat",
+ "params": {
+  "s": 1
+ },
+ "conflict": null,
+ "question": "Which year has the second-highest Costs?",
+ "options": [
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024"
+ ],
+ "answer_idx": 3,
+ "answer": "2021",
+ "gt_margin": 3,
+ "image": "tasks/t00250a/image.png",
+ "spec": "tasks/t00250a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 3,
+  "margin_px": 9.0,
+  "reasons": []
+ }
+}

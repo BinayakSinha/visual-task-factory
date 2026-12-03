@@ -1,0 +1,31 @@
+{
+ "id": "t00097",
+ "pair_id": null,
+ "seed": 1929245186,
+ "chart": "line",
+ "level": 3,
+ "qtype": "always_above",
+ "params": {
+  "a": 1,
+  "b": 2
+ },
+ "conflict": null,
+ "question": "Is Revenue above Costs in every month?",
+ "options": [
+  "Yes",
+  "No"
+ ],
+ "answer_idx": 1,
+ "answer": "No",
+ "gt_margin": 25,
+ "image": "tasks/t00097/image.png",
+ "spec": "tasks/t00097/spec.json",
+ "verification": {
+  "status": "rejected",
+  "pixel_answer": null,
+  "margin_px": null,
+  "reasons": [
+   "occluded:s0@3"
+  ]
+ }
+}

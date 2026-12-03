@@ -1,0 +1,30 @@
+{
+ "id": "t00266a",
+ "pair_id": "t00266",
+ "seed": 2033636662,
+ "chart": "line",
+ "level": 2,
+ "qtype": "compare_pair",
+ "params": {
+  "s": 0,
+  "a": 4,
+  "b": 2
+ },
+ "conflict": null,
+ "question": "Is Returns higher in Jun than in Apr?",
+ "options": [
+  "Yes",
+  "No"
+ ],
+ "answer_idx": 1,
+ "answer": "No",
+ "gt_margin": 8,
+ "image": "tasks/t00266a/image.png",
+ "spec": "tasks/t00266a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 25.0,
+  "reasons": []
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "id": "t00203a",
+ "pair_id": "t00203",
+ "seed": 438761609,
+ "chart": "line",
+ "level": 2,
+ "qtype": "compare_pair",
+ "params": {
+  "s": 0,
+  "a": 5,
+  "b": 4
+ },
+ "conflict": null,
+ "question": "Is Costs higher in Aug than in Jul?",
+ "options": [
+  "Yes",
+  "No"
+ ],
+ "answer_idx": 1,
+ "answer": "No",
+ "gt_margin": 22,
+ "image": "tasks/t00203a/image.png",
+ "spec": "tasks/t00203a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 69.5,
+  "reasons": []
+ }
+}

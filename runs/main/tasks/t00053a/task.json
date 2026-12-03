@@ -1,0 +1,28 @@
+{
+ "id": "t00053a",
+ "pair_id": "t00053",
+ "seed": 1927728186,
+ "chart": "line",
+ "level": 1,
+ "qtype": "trend",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Between Feb and Jun, did Revenue increase or decrease overall?",
+ "options": [
+  "Increased",
+  "Decreased"
+ ],
+ "answer_idx": 1,
+ "answer": "Decreased",
+ "gt_margin": 31,
+ "image": "tasks/t00053a/image.png",
+ "spec": "tasks/t00053a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 98.0,
+  "reasons": []
+ }
+}

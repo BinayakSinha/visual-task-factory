@@ -1,0 +1,29 @@
+{
+ "id": "t00151",
+ "pair_id": null,
+ "seed": 638019485,
+ "chart": "line",
+ "level": 3,
+ "qtype": "always_above",
+ "params": {
+  "a": 0,
+  "b": 1
+ },
+ "conflict": null,
+ "question": "Is Orders above Signups in every month?",
+ "options": [
+  "Yes",
+  "No"
+ ],
+ "answer_idx": 1,
+ "answer": "No",
+ "gt_margin": 56,
+ "image": "tasks/t00151/image.png",
+ "spec": "tasks/t00151/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 176.0,
+  "reasons": []
+ }
+}

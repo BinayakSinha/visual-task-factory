@@ -1,0 +1,65 @@
+{
+ "chart": "bar",
+ "level": 3,
+ "axis": "year",
+ "title": "Revenue vs Costs vs Signups by year",
+ "categories": [
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023",
+  "2024"
+ ],
+ "series": [
+  {
+   "name": "Revenue",
+   "color": "red",
+   "values": [
+    35,
+    80,
+    20,
+    32,
+    83,
+    44,
+    50,
+    56
+   ]
+  },
+  {
+   "name": "Costs",
+   "color": "green",
+   "values": [
+    59,
+    56,
+    89,
+    77,
+    14,
+    47,
+    86,
+    53
+   ]
+  },
+  {
+   "name": "Signups",
+   "color": "blue",
+   "values": [
+    26,
+    98,
+    71,
+    62,
+    5,
+    95,
+    32,
+    86
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": true,
+ "conflict": null
+}

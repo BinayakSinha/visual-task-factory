@@ -1,0 +1,35 @@
+{
+ "id": "t00208b",
+ "pair_id": "t00208",
+ "seed": 877776915,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "argmin_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which product has the lowest Returns?",
+ "options": [
+  "Granite",
+  "Ion",
+  "Helix",
+  "Cobalt",
+  "Bravo",
+  "Ember",
+  "Falcon",
+  "Delta",
+  "Alpha"
+ ],
+ "answer_idx": 1,
+ "answer": "Ion",
+ "gt_margin": 3,
+ "image": "tasks/t00208b/image.png",
+ "spec": "tasks/t00208b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 9.0,
+  "reasons": []
+ }
+}

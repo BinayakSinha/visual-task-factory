@@ -1,0 +1,27 @@
+{
+ "chart": "bar",
+ "level": 1,
+ "axis": "month",
+ "title": "Users by month",
+ "categories": [
+  "Feb",
+  "Mar",
+  "Apr"
+ ],
+ "series": [
+  {
+   "name": "Users",
+   "color": "red",
+   "values": [
+    5,
+    89,
+    29
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": true,
+ "rotate_labels": false,
+ "conflict": null
+}

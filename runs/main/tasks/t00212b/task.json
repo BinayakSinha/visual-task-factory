@@ -1,0 +1,30 @@
+{
+ "id": "t00212b",
+ "pair_id": "t00212",
+ "seed": 1477498382,
+ "chart": "line",
+ "level": 2,
+ "qtype": "compare_pair",
+ "params": {
+  "s": 0,
+  "a": 0,
+  "b": 3
+ },
+ "conflict": null,
+ "question": "Is Signups higher in 2015 than in 2018?",
+ "options": [
+  "Yes",
+  "No"
+ ],
+ "answer_idx": 0,
+ "answer": "Yes",
+ "gt_margin": 12,
+ "image": "tasks/t00212b/image.png",
+ "spec": "tasks/t00212b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 0,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

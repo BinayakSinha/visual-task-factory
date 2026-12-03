@@ -1,0 +1,42 @@
+{
+ "chart": "line",
+ "level": 2,
+ "axis": "month",
+ "title": "Returns vs Users by month",
+ "categories": [
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct"
+ ],
+ "series": [
+  {
+   "name": "Returns",
+   "color": "orange",
+   "values": [
+    62,
+    48,
+    44,
+    43,
+    50
+   ]
+  },
+  {
+   "name": "Users",
+   "color": "green",
+   "values": [
+    56,
+    58,
+    38,
+    40,
+    39
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

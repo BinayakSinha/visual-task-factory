@@ -1,0 +1,48 @@
+{
+ "chart": "bar",
+ "level": 2,
+ "axis": "region",
+ "title": "Costs vs Returns by region",
+ "categories": [
+  "Rural",
+  "Harbor",
+  "Metro",
+  "South",
+  "East",
+  "Central",
+  "North"
+ ],
+ "series": [
+  {
+   "name": "Costs",
+   "color": "red",
+   "values": [
+    83,
+    29,
+    59,
+    41,
+    5,
+    17,
+    95
+   ]
+  },
+  {
+   "name": "Returns",
+   "color": "orange",
+   "values": [
+    11,
+    23,
+    47,
+    17,
+    83,
+    53,
+    89
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

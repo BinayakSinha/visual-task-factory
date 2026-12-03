@@ -1,0 +1,57 @@
+{
+ "chart": "bar",
+ "level": 3,
+ "axis": "product",
+ "title": "Revenue vs Costs by product",
+ "categories": [
+  "Helix",
+  "Alpha",
+  "Falcon",
+  "Jade",
+  "Ion",
+  "Ember",
+  "Granite",
+  "Bravo",
+  "Cobalt",
+  "Delta"
+ ],
+ "series": [
+  {
+   "name": "Revenue",
+   "color": "red",
+   "values": [
+    5,
+    44,
+    14,
+    38,
+    62,
+    41,
+    11,
+    83,
+    71,
+    20
+   ]
+  },
+  {
+   "name": "Costs",
+   "color": "purple",
+   "values": [
+    53,
+    5,
+    17,
+    83,
+    20,
+    35,
+    95,
+    29,
+    38,
+    50
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": true,
+ "conflict": null
+}

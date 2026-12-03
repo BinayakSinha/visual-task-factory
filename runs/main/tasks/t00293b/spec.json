@@ -1,0 +1,45 @@
+{
+ "chart": "line",
+ "level": 2,
+ "axis": "year",
+ "title": "Costs vs Revenue by year",
+ "categories": [
+  "2018",
+  "2019",
+  "2020",
+  "2021",
+  "2022",
+  "2023"
+ ],
+ "series": [
+  {
+   "name": "Costs",
+   "color": "green",
+   "values": [
+    57,
+    34,
+    37,
+    47,
+    28,
+    38
+   ]
+  },
+  {
+   "name": "Revenue",
+   "color": "blue",
+   "values": [
+    45,
+    56,
+    72,
+    86,
+    100,
+    100
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": true,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

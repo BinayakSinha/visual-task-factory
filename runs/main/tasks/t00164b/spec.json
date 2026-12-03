@@ -1,0 +1,61 @@
+{
+ "chart": "bar",
+ "level": 3,
+ "axis": "product",
+ "title": "Orders vs Returns vs Costs by product",
+ "categories": [
+  "Helix",
+  "Ember",
+  "Granite",
+  "Cobalt",
+  "Bravo",
+  "Alpha",
+  "Falcon"
+ ],
+ "series": [
+  {
+   "name": "Orders",
+   "color": "purple",
+   "values": [
+    71,
+    38,
+    65,
+    74,
+    44,
+    17,
+    80
+   ]
+  },
+  {
+   "name": "Returns",
+   "color": "orange",
+   "values": [
+    44,
+    32,
+    71,
+    86,
+    20,
+    83,
+    80
+   ]
+  },
+  {
+   "name": "Costs",
+   "color": "green",
+   "values": [
+    41,
+    23,
+    32,
+    50,
+    53,
+    41,
+    98
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

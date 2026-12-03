@@ -1,0 +1,30 @@
+{
+ "id": "t00039a",
+ "pair_id": "t00039",
+ "seed": 2132084004,
+ "chart": "bar",
+ "level": 1,
+ "qtype": "argmin_cat",
+ "params": {
+  "s": 0
+ },
+ "conflict": null,
+ "question": "Which region has the lowest Orders?",
+ "options": [
+  "Inland",
+  "Rural",
+  "Harbor",
+  "Metro"
+ ],
+ "answer_idx": 2,
+ "answer": "Harbor",
+ "gt_margin": 12,
+ "image": "tasks/t00039a/image.png",
+ "spec": "tasks/t00039a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 2,
+  "margin_px": 38.0,
+  "reasons": []
+ }
+}

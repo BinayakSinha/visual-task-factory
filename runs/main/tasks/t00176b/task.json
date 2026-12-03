@@ -1,0 +1,30 @@
+{
+ "id": "t00176b",
+ "pair_id": "t00176",
+ "seed": 390887330,
+ "chart": "line",
+ "level": 3,
+ "qtype": "trend",
+ "params": {
+  "s": 1
+ },
+ "conflict": "misleading_title",
+ "question": "Between 2016 and 2023, did Users increase or decrease overall?",
+ "options": [
+  "Increased",
+  "Decreased"
+ ],
+ "answer_idx": 0,
+ "answer": "Increased",
+ "gt_margin": 12,
+ "image": "tasks/t00176b/image.png",
+ "spec": "tasks/t00176b/spec.json",
+ "verification": {
+  "status": "rejected",
+  "pixel_answer": null,
+  "margin_px": null,
+  "reasons": [
+   "occluded:s0@2"
+  ]
+ }
+}

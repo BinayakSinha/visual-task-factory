@@ -1,0 +1,54 @@
+{
+ "chart": "bar",
+ "level": 3,
+ "axis": "month",
+ "title": "Signups vs Returns by month",
+ "categories": [
+  "Feb",
+  "Mar",
+  "Apr",
+  "May",
+  "Jun",
+  "Jul",
+  "Aug",
+  "Sep",
+  "Oct"
+ ],
+ "series": [
+  {
+   "name": "Signups",
+   "color": "blue",
+   "values": [
+    44,
+    71,
+    53,
+    47,
+    8,
+    89,
+    68,
+    98,
+    80
+   ]
+  },
+  {
+   "name": "Returns",
+   "color": "orange",
+   "values": [
+    71,
+    29,
+    50,
+    26,
+    92,
+    44,
+    74,
+    98,
+    47
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": true,
+ "conflict": null
+}

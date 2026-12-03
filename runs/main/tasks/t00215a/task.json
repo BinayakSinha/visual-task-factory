@@ -1,0 +1,32 @@
+{
+ "id": "t00215a",
+ "pair_id": "t00215",
+ "seed": 1668748295,
+ "chart": "line",
+ "level": 3,
+ "qtype": "compare_pair",
+ "params": {
+  "s": 2,
+  "a": 3,
+  "b": 9
+ },
+ "conflict": null,
+ "question": "Is Costs higher in Apr than in Oct?",
+ "options": [
+  "Yes",
+  "No"
+ ],
+ "answer_idx": 1,
+ "answer": "No",
+ "gt_margin": 11,
+ "image": "tasks/t00215a/image.png",
+ "spec": "tasks/t00215a/spec.json",
+ "verification": {
+  "status": "rejected",
+  "pixel_answer": null,
+  "margin_px": null,
+  "reasons": [
+   "occluded:s0@6"
+  ]
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "chart": "bar",
+ "level": 3,
+ "axis": "year",
+ "title": "Users vs Signups vs Revenue by year",
+ "categories": [
+  "2015",
+  "2016",
+  "2017",
+  "2018",
+  "2019",
+  "2020",
+  "2021"
+ ],
+ "series": [
+  {
+   "name": "Users",
+   "color": "red",
+   "values": [
+    59,
+    56,
+    38,
+    5,
+    83,
+    65,
+    47
+   ]
+  },
+  {
+   "name": "Signups",
+   "color": "cyan",
+   "values": [
+    14,
+    11,
+    17,
+    74,
+    56,
+    89,
+    59
+   ]
+  },
+  {
+   "name": "Revenue",
+   "color": "green",
+   "values": [
+    47,
+    95,
+    23,
+    5,
+    14,
+    98,
+    77
+   ]
+  }
+ ],
+ "y_max": 110,
+ "grid": false,
+ "value_labels": false,
+ "rotate_labels": false,
+ "conflict": null
+}

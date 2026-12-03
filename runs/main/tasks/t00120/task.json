@@ -1,0 +1,29 @@
+{
+ "id": "t00120",
+ "pair_id": null,
+ "seed": 1799361519,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "top_series_at",
+ "params": {
+  "c": 3
+ },
+ "conflict": "color_name_mismatch",
+ "question": "In 2018, which series has the highest value?",
+ "options": [
+  "Purple",
+  "Cyan",
+  "Red"
+ ],
+ "answer_idx": 0,
+ "answer": "Purple",
+ "gt_margin": 21,
+ "image": "tasks/t00120/image.png",
+ "spec": "tasks/t00120/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 0,
+  "margin_px": 66.0,
+  "reasons": []
+ }
+}

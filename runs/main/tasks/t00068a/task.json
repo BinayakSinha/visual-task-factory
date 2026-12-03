@@ -1,0 +1,30 @@
+{
+ "id": "t00068a",
+ "pair_id": "t00068",
+ "seed": 2133201995,
+ "chart": "line",
+ "level": 1,
+ "qtype": "compare_pair",
+ "params": {
+  "s": 0,
+  "a": 3,
+  "b": 0
+ },
+ "conflict": null,
+ "question": "Is Returns higher in 2020 than in 2017?",
+ "options": [
+  "Yes",
+  "No"
+ ],
+ "answer_idx": 0,
+ "answer": "Yes",
+ "gt_margin": 17,
+ "image": "tasks/t00068a/image.png",
+ "spec": "tasks/t00068a/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 0,
+  "margin_px": 54.0,
+  "reasons": []
+ }
+}

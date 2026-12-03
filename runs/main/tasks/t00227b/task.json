@@ -1,0 +1,28 @@
+{
+ "id": "t00227b",
+ "pair_id": "t00227",
+ "seed": 730160159,
+ "chart": "line",
+ "level": 3,
+ "qtype": "top_series_at",
+ "params": {
+  "c": 9
+ },
+ "conflict": "color_name_mismatch",
+ "question": "In Oct, which series has the highest value?",
+ "options": [
+  "Cyan",
+  "Red"
+ ],
+ "answer_idx": 1,
+ "answer": "Red",
+ "gt_margin": 12,
+ "image": "tasks/t00227b/image.png",
+ "spec": "tasks/t00227b/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 1,
+  "margin_px": 37.0,
+  "reasons": []
+ }
+}

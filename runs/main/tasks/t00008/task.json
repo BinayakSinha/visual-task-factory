@@ -1,0 +1,37 @@
+{
+ "id": "t00008",
+ "pair_id": null,
+ "seed": 922121676,
+ "chart": "bar",
+ "level": 3,
+ "qtype": "count_greater",
+ "params": {
+  "s": 2,
+  "c": 4
+ },
+ "conflict": null,
+ "question": "In how many other regions is Orders higher than in Central?",
+ "options": [
+  "0",
+  "1",
+  "2",
+  "3",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9"
+ ],
+ "answer_idx": 9,
+ "answer": "9",
+ "gt_margin": 3,
+ "image": "tasks/t00008/image.png",
+ "spec": "tasks/t00008/spec.json",
+ "verification": {
+  "status": "verified",
+  "pixel_answer": 9,
+  "margin_px": 9.0,
+  "reasons": []
+ }
+}
