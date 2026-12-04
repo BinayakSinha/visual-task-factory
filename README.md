@@ -159,3 +159,7 @@ every minimal pair differs in exactly one value and has a different answer.
 
 - Adaptive difficulty: raise difficulty knobs on the axes where a model still passes, to find its breaking point
 - More domains on the same spec → render → verify pattern: tables, scatter plots, simple diagrams
+
+## License
+
+MIT, see [LICENSE](LICENSE).
